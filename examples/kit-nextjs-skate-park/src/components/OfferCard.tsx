@@ -1,30 +1,31 @@
-import { Text, NextImage, Field, ImageField } from '@sitecore-content-sdk/nextjs';
+import { Text, Field } from '@sitecore-content-sdk/nextjs';
 
+// Field names must match the Offer template in Sitecore (Project/seiftamer/Offer).
 type OfferCardProps = {
   params: { [key: string]: string };
-  fields?: { Title: Field<string>; Price: Field<string>; Image: ImageField };
+  fields?: { Title: Field<string>; 'Discount Percent': Field<number> };
 };
 
+// Main look. The badge is a rendering parameter (ShowDiscountBadge) -> arrives as params.ShowDiscountBadge === '1'.
 export const Default = ({ params, fields }: OfferCardProps) => {
-  if (!fields) return null;
+  if (!fields) return null; // null-safe: datasource not chosen yet
   const badge = params?.ShowDiscountBadge === '1';
   return (
     <article className="offer-card">
-      <NextImage field={fields.Image} width={400} height={240} />
       {badge && <span className="badge">-20%</span>}
       <Text tag="h3" field={fields.Title} />
-      <Text tag="p" field={fields.Price} />
+      <Text tag="p" field={fields['Discount Percent']} />
     </article>
   );
 };
 
+// Variant: second named export, same rendering and content, different layout.
 export const Compact = ({ fields }: OfferCardProps) => {
   if (!fields) return null;
   return (
     <article className="offer-card offer-card--compact">
       <Text tag="strong" field={fields.Title} />
-      <Text tag="span" field={fields.Price} />
+      <Text tag="span" field={fields['Discount Percent']} />
     </article>
   );
 };
-
