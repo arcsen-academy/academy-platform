@@ -119,12 +119,14 @@
 
 .position-left,
 .position-left * {
-  text-align: left !important;
+  /* logical value so the alignment mirrors on RTL (ar-EG) pages */
+  text-align: start !important;
 }
 
 .position-right,
 .position-right * {
-  text-align: right !important;
+  /* logical value so the alignment mirrors on RTL (ar-EG) pages */
+  text-align: end !important;
 }
 
 .position-center,

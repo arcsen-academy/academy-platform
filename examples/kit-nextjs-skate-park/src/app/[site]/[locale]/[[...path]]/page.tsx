@@ -12,6 +12,8 @@ import Layout from "src/Layout";
 import components from ".sitecore/component-map";
 import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
+import HtmlLangDir from "src/components/HtmlLangDir";
+import { getDir } from "src/lib/dir";
 import { setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "src/lib/utils";
 
@@ -60,9 +62,13 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <NextIntlClientProvider>
-      <Providers page={page} componentProps={componentProps}>
-        <Layout page={page} baseUrl={baseUrl || undefined} />
-      </Providers>
+      {/* lang/dir from the route's language: SSR on this wrapper, <html> synced on the client */}
+      <div lang={locale} dir={getDir(locale)}>
+        <HtmlLangDir locale={locale} />
+        <Providers page={page} componentProps={componentProps}>
+          <Layout page={page} baseUrl={baseUrl || undefined} />
+        </Providers>
+      </div>
     </NextIntlClientProvider>
   );
 }
@@ -99,7 +105,9 @@ function toSdkMetadataFields(
     if (typeof value !== "string" && typeof value !== "number") return undefined;
     return String(value) ? field : undefined;
   };
+  // _Seo template fields ("Meta Title" / "Meta Description") take priority for <title> and description
   const title =
+    text(fields?.['Meta Title']) ??
     text(fields?.Title) ??
     text(fields?.metadataTitle) ??
     text(fields?.pageTitle) ??
@@ -110,6 +118,7 @@ function toSdkMetadataFields(
     Title: title,
     baseMetadataTitle: text(fields?.baseMetadataTitle) ?? text(fields?.metadataTitle) ?? title,
     baseMetadataDescription:
+      text(fields?.['Meta Description']) ??
       text(fields?.baseMetadataDescription) ??
       text(fields?.metadataDescription) ??
       text(fields?.pageSummary) ??
