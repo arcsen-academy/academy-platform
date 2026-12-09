@@ -14,8 +14,9 @@ export default getRequestConfig(async ({ requestLocale }: GetRequestConfigParams
   const [parsedSite, parsedLocale] = requested?.split('_') || [];
   const locale = hasLocale(routing.locales, parsedLocale) ? parsedLocale : routing.defaultLocale;
 
-  const messages: Record<string, object> = {};
-  messages[parsedSite] = await client.getDictionary({
+  // Flat messages (one site per request) so components can call t('FromPrice') directly.
+  // The starter nested them as messages[site], which would force t(`${site}.FromPrice`).
+  const messages = await client.getDictionary({
     locale,
     site: parsedSite,
   });

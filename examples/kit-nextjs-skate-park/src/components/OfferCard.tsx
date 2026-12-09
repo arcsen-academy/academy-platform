@@ -1,31 +1,38 @@
-import { Text, Field } from '@sitecore-content-sdk/nextjs';
+import { Text, NextImage, Field, ImageField } from '@sitecore-content-sdk/nextjs';
+import { useTranslations } from 'next-intl';
 
-// Field names must match the Offer template in Sitecore (Project/seiftamer/Offer).
 type OfferCardProps = {
   params: { [key: string]: string };
-  fields?: { Title: Field<string>; 'Discount Percent': Field<number> };
+  fields?: { Title: Field<string>; Price: Field<string>; Image: ImageField };
 };
 
-// Main look. The badge is a rendering parameter (ShowDiscountBadge) -> arrives as params.ShowDiscountBadge === '1'.
 export const Default = ({ params, fields }: OfferCardProps) => {
-  if (!fields) return null; // null-safe: datasource not chosen yet
+  // Sitecore dictionary -> next-intl messages (loaded in src/i18n/request.ts), never hard-coded labels
+  const t = useTranslations();
+  if (!fields) return null;
   const badge = params?.ShowDiscountBadge === '1';
   return (
     <article className="offer-card">
-      {badge && <span className="badge">-20%</span>}
+      <NextImage field={fields.Image} width={400} height={240} />
+      {/* dir="ltr" keeps the minus sign before the number on RTL pages */}
+      {badge && <span className="badge" dir="ltr">-20%</span>}
       <Text tag="h3" field={fields.Title} />
-      <Text tag="p" field={fields['Discount Percent']} />
+      <p>
+        {t('FromPrice')} <Text tag="span" field={fields.Price} /> SAR
+      </p>
     </article>
   );
 };
 
-// Variant: second named export, same rendering and content, different layout.
 export const Compact = ({ fields }: OfferCardProps) => {
+  const t = useTranslations();
   if (!fields) return null;
   return (
     <article className="offer-card offer-card--compact">
       <Text tag="strong" field={fields.Title} />
-      <Text tag="span" field={fields['Discount Percent']} />
+      <span>
+        {t('FromPrice')} <Text tag="span" field={fields.Price} /> SAR
+      </span>
     </article>
   );
 };

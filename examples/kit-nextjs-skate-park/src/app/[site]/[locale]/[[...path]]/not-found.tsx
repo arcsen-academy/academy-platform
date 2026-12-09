@@ -5,9 +5,19 @@ import scConfig from "sitecore.config";
 import Layout from "src/Layout";
 import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
+import { headers } from "next/headers";
+import HtmlLangDir from "src/components/HtmlLangDir";
+import { getDir } from "src/lib/dir";
 
 export default async function NotFound() {
-  const { site, locale } = getCachedPageParams();
+  const cached = getCachedPageParams();
+  // The page cache is empty when Next renders this boundary, so fall back to the
+  // request headers the Sitecore proxy sets: x-sc-locale ("ar-EG") and
+  // x-sc-rewrite ("/<site>/<locale>/<path>"). Without this the 404 page is always English.
+  const h = await headers();
+  const rewriteSite = h.get("x-sc-rewrite")?.split("/")[1];
+  const site = cached.site || rewriteSite;
+  const locale = cached.locale || h.get("x-sc-locale") || undefined;
 
   try {
     const page = await client.getErrorPage(ErrorPage.NotFound, {
@@ -18,9 +28,13 @@ export default async function NotFound() {
     if (page) {
       return (
         <NextIntlClientProvider>
-          <Providers page={page}>
-            <Layout page={page} />
-          </Providers>
+          {/* same lang/dir wrapper as page.tsx so the Arabic 404 page renders right-to-left */}
+          <div lang={locale} dir={getDir(locale ?? "")}>
+            <HtmlLangDir locale={locale ?? ""} />
+            <Providers page={page}>
+              <Layout page={page} />
+            </Providers>
+          </div>
         </NextIntlClientProvider>
       );
     }

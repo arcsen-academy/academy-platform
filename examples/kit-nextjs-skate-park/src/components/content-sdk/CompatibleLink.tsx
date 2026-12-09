@@ -1,7 +1,8 @@
 'use client';
 
 import React, { forwardRef } from 'react';
-import NextLink from 'next/link';
+// next-intl's Link instead of next/link, so internal links keep the current locale prefix (/ar-EG/...)
+import { Link as NextLink } from 'src/i18n/navigation';
 import { Link as ContentSdkLink } from '@sitecore-content-sdk/nextjs';
 
 const FILE_EXTENSION_MATCHER = /^\/.*\.\w+$/;

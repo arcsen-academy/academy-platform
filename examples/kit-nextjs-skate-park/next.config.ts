@@ -34,6 +34,12 @@ const nextConfig: NextConfig = {
     unoptimized: process.env.NODE_ENV === 'development',
   },
   
+  // The assignment uses /ar URLs; the Sitecore language is ar-EG, so /ar redirects to the real route.
+  redirects: async () => [
+    { source: '/ar', destination: '/ar-EG', permanent: false },
+    { source: '/ar/:path*', destination: '/ar-EG/:path*', permanent: false },
+  ],
+
   // Sitemap, robots, and AI JSON endpoints via rewrites; handlers live under app/api/
   rewrites: async () => {
     return [
