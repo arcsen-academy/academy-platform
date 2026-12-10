@@ -16,9 +16,9 @@
     li {
       @apply bg-transparent block text-[13px];
       a {
-        @apply inline text-text-basic relative pl-[10px] text-[1em] no-underline hover:text-text-basic-active hover:no-underline hover:border-b-1 hover:border-solid hover:border-border-basic-color;
+        @apply inline text-text-basic relative ps-[10px] text-[1em] no-underline hover:text-text-basic-active hover:no-underline hover:border-b-1 hover:border-solid hover:border-border-basic-color;
         &:before {
-          @apply content-["\f054"] absolute left-0 top-[50%] translate-y-[-50%] text-[10px];
+          @apply content-["\f054"] absolute start-0 top-[50%] translate-y-[-50%] text-[10px] rtl:-scale-x-100;
         }
       }
     }
@@ -34,6 +34,6 @@
     @apply border-none;
   }
   li {
-    @apply block ml-[20px];
+    @apply block ms-[20px];
   }
 }

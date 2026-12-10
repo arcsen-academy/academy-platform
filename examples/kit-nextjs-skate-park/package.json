@@ -94,5 +94,9 @@
     "test:coverage:unit": "jest --coverage --testPathIgnorePatterns=geo",
     "test:geo:watch": "jest --watch --testPathPatterns=geo --coverage=false",
     "test:coverage": "jest --coverage"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "@swc/core@1.16.22": true
   }
 }

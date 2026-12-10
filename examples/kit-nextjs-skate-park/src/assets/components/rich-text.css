@@ -17,10 +17,10 @@
     @apply box-border m-0 p-0;
 
     li {
-      @apply text-[13px] relative leading-[21px] list-none m-0 p-[5px_0_5px_25px];
+      @apply text-[13px] relative leading-[21px] list-none m-0 py-[5px] pe-0 ps-[25px];
 
       &:before {
-        @apply inline-block align-middle text-[12px] font-[FontAwesome] absolute top-[3px] left-0 text-text-basic text-center content-['\f046'] w-[20px] my-0 ml-0 mr-[5px] p-0;
+        @apply inline-block align-middle text-[12px] font-[FontAwesome] absolute top-[3px] start-0 text-text-basic text-center content-['\f046'] w-[20px] my-0 ms-0 me-[5px] p-0;
       }
     }
   }
@@ -30,7 +30,7 @@
   ul {
     li {
       &:before {
-        @apply inline-block align-middle text-[12px] font-[FontAwesome] absolute top-[3px] left-0 text-text-basic text-center content-['\f046'] w-[20px] my-0 ml-0 mr-[5px] p-0;
+        @apply inline-block align-middle text-[12px] font-[FontAwesome] absolute top-[3px] start-0 text-text-basic text-center content-['\f046'] w-[20px] my-0 ms-0 me-[5px] p-0;
       }
     }
   }
@@ -38,7 +38,7 @@
 
 .media-link {
   &.file-type-icon-media-link {
-    @apply float-left;
+    @apply float-start;
     .field-filetypeicon {
       @apply text-center;
     }

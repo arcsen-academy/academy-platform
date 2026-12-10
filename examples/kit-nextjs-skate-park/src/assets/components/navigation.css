@@ -67,7 +67,7 @@
 
     .level0,
     .level1 {
-      @apply float-left ml-[30px];
+      @apply float-start ms-[30px];
 
       > .navigation-title {
         > a {
@@ -99,7 +99,7 @@
 
       .level0,
       .level1 {
-        @apply float-none ml-0;
+        @apply float-none ms-0;
         > .navigation-title {
           > a {
             @apply text-[30px] leading-[90px];
@@ -113,11 +113,11 @@
 
     .menu-mobile-navigate-wrapper {
       .menu-mobile-navigate {
-        @apply inline-block z-[2] absolute right-[18px] top-[18px] h-[28px] w-[28px] opacity-0;
+        @apply inline-block z-[2] absolute end-[18px] top-[18px] h-[28px] w-[28px] opacity-0;
       }
 
       .menu-mobile-navigate:checked ~ .menu-humburger::before {
-        @apply text-text-basic-active text-[48px] fixed top-0 right-0 mt-[27px] mr-[18px] leading-0 border-0;
+        @apply text-text-basic-active text-[48px] fixed top-0 end-0 mt-[27px] me-[18px] leading-0 border-0;
         content: '\00d7';
       }
 
@@ -127,7 +127,7 @@
 
       .menu-humburger {
         &::before {
-          @apply w-[28px] h-[18px] mr-[18px] mt-[37px] block border-t-[6px] border-b-[6px] border-solid border-t-bg-black border-b-bg-black float-right z-[99] cursor-pointer;
+          @apply w-[28px] h-[18px] me-[18px] mt-[37px] block border-t-[6px] border-b-[6px] border-solid border-t-bg-black border-b-bg-black float-end z-[99] cursor-pointer;
           content: '';
         }
       }
