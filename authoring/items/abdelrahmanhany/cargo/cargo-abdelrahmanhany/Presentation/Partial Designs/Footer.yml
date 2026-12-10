@@ -1,0 +1,71 @@
+﻿---
+ID: "e974c307-775f-49a7-8c15-453667ce539d"
+Parent: "54fe0bcd-1d5e-4cff-bf16-bf12abf02dd9"
+Template: "fd2059fd-6043-4dfe-8c04-e2437ce87634"
+Path: "/sitecore/content/abdelrahmanhany/cargo-abdelrahmanhany/Presentation/Partial Designs/Footer"
+BranchID: "8204a950-cbaa-4d06-878b-11ced5ddc1ad"
+SharedFields:
+- ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
+  Hint: Signature
+  Value: footer
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "00233e07-c4d2-40ae-84f1-3e4ffed0bc84"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{562C4AAC-210F-40D7-9029-8EC7C54D16D0}"
+          p:before="*"
+          s:id="{7A1D9A21-B8D7-42F9-9B0B-92ABF8D1974F}"
+          s:par="?Styles=%7b9DAC6F38-AFE3-4766-AD48-13F16A033942%7d%7c%7b1B4DB726-DCBC-4D38-9777-D1732D8D5342%7d%7c%7b5290B1CD-C4F1-4D1F-93FC-EEF5D10BB2AF%7d%7c%7bD571ED15-EB47-4DC1-96AE-B1EEC8607774%7d%7c%7b0F32BB81-5E07-470F-8CD9-AB43887C1872%7d%7c%7bC38BC31E-C292-4AF1-AA10-F9657A65C994%7d%7c%7bBDD050B8-05C7-46DC-A3FE-E285E556E729%7d%7c%7b8CC94926-42B3-4D3A-B87B-6791E58157B2%7d%7c%7bB66A60D7-18DA-4EDF-B94A-A74DCDD5F1FF%7d%7c%7b54D067D8-E06C-4D6E-BB02-DA97BDF6C4E3%7d%7c%7b6B335B7A-C920-4508-9EC2-54060F038E45%7d%7c%7bE558061F-4362-4668-9B3D-239D7ADC1517%7d%7c%7b544958CB-5E34-4212-A585-AB3676884D72%7d%7c%7bC10BDB4F-655A-4BE3-B70A-A23D906AE601%7d%7c%7bF1D6FB18-F9BF-417E-9755-4830D0CB4C8C%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d&amp;DynamicPlaceholderId=1"
+          s:ph="headless-footer" />
+        <r
+          uid="{51AEAC38-222E-4D6A-B2BA-9D59A61F9C25}"
+          p:after="r[@uid='{562C4AAC-210F-40D7-9029-8EC7C54D16D0}']"
+          s:ds="local:/Data/Address"
+          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+          s:par="?Styles=%7bA86A5232-0B5D-4263-8F91-2D2E25E81D4A%7d&amp;FieldNames=%7bFBA524D5-6A5D-441A-A319-C4CE72DA2C4F%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d%7c%7b31A49E90-E4B4-4F04-A3C7-E15B6835990F%7d"
+          s:ph="/headless-footer/container-1" />
+        <r
+          uid="{A8197600-7C80-4B05-BF68-F75FE6C99FB0}"
+          p:after="*[1=2]"
+          s:ds="local:/Data/Contact info"
+          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+          s:par="?Styles=%7bA86A5232-0B5D-4263-8F91-2D2E25E81D4A%7d&amp;FieldNames=%7bFBA524D5-6A5D-441A-A319-C4CE72DA2C4F%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d%7c%7b31A49E90-E4B4-4F04-A3C7-E15B6835990F%7d"
+          s:ph="/headless-footer/container-1" />
+      </d>
+    </r>
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{EDB00EAA-5ACA-4C4D-8B88-3195D992F980}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T194404Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "aa3f5d98-5404-416b-ba32-7648b9cd6df5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T194411Z

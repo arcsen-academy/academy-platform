@@ -10,7 +10,8 @@
       { "name": "placeholders", "path": "/sitecore/layout/Placeholder Settings/Project/abdelrahmanhany" },
       { "name": "workflow",     "path": "/sitecore/system/Workflows/Falcon workflow abdelrahmanhany" },
       { "name": "media",        "path": "/sitecore/media library/Project/abdelrahmanhany/falcon-abdelrahmanhany" },
-      { "name": "site",         "path": "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany" }
+      { "name": "site",         "path": "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany" },
+      { "name": "cargo",        "path": "/sitecore/content/abdelrahmanhany/cargo-abdelrahmanhany" }
     ]
   }
 }
