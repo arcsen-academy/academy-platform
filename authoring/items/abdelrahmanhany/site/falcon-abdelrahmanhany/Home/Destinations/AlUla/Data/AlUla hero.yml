@@ -1,0 +1,30 @@
+﻿---
+ID: "7059cd22-aeec-4628-8dc1-43538ce2caa4"
+Parent: "2d28f961-aee0-4b21-bd95-759991ca1c28"
+Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/AlUla/Data/AlUla hero"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261209T212548Z
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: AlUla
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c60d924e-fc69-414a-be2b-073c3f0ecfe8"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{C3F513AC-87C9-4ACF-A70E-AAE3D2EAB391}" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T122650Z

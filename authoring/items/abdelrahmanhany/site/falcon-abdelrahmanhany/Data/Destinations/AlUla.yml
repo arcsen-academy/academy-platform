@@ -1,0 +1,113 @@
+﻿---
+ID: "837bab9d-4251-4824-a157-cba9ba5ec776"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/AlUla"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 1450
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{BEB9BE31-256C-4B28-8380-E765692FA2AD}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{052F2AB4-4EEB-42FE-9999-36BC59439AAD}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1c17a2b3-f7e4-4fae-8a8e-c9b58f63b951"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: المقابر النبطية القديمة والأخاديد الصحراوية في شمال غرب المملكة العربية السعودية.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T203653Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{C3F513AC-87C9-4ACF-A70E-AAE3D2EAB391}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a6e59eec-c151-4ffc-bde1-b2be75de1e49"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261127T003215Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <div dir="rtl">
+        <p><strong>العلا</strong> وادٍ واحيّ عريق في شمال غرب المملكة العربية السعودية، تحيط به أودية من الحجر الرملي وتكوينات صخرية نحتتها الرياح عبر آلاف السنين. سكن الإنسان هذه المنطقة منذ أكثر من 7,000 عام، وكان الوادي محطة رئيسية على طرق تجارة البخور التي ربطت الجزيرة العربية بالبحر الأبيض المتوسط.</p>
+        
+        <p>أبرز معالمها <strong>الحِجر</strong>، أول موقع سعودي يُدرج في قائمة التراث العالمي لليونسكو، ويضم أكثر من 100 مقبرة ضخمة نحتها الأنباط في الصخر، وهي الحضارة نفسها التي شيّدت البتراء.</p>
+        
+        <ul>
+          <li><strong>الحِجر:</strong> مقابر نبطية منحوتة في جبال الحجر الرملي</li>
+          <li><strong>جبل الفيل:</strong> قوس صخري طبيعي، وأجمل وقت لزيارته عند الغروب</li>
+          <li><strong>البلدة القديمة:</strong> متاهة من البيوت الطينية التاريخية</li>
+          <li><strong>مرايا:</strong> قاعة حفلات مكسوّة بالمرايا تعكس جمال الصحراء</li>
+        </ul>
+        
+        <p>أفضل وقت للزيارة من <strong>أكتوبر إلى مارس</strong>، حيث تكون الأيام دافئة والليالي باردة. تهبط الرحلات في مطار العلا الدولي (ULH)، على مسافة قصيرة بالسيارة من أبرز المواقع.</p>
+        </div>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: العلا
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: "Ancient Nabataean tombs and desert canyons in north-west Saudi Arabia."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T201923Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{C3F513AC-87C9-4ACF-A70E-AAE3D2EAB391}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4bc15595-2de3-4b93-afa7-f3587bc36e1c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163310Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>AlUla</strong> is an ancient oasis valley in north-west Saudi Arabia, surrounded by sandstone canyons and rock formations shaped by wind over thousands of years. People have lived here for more than 7,000 years, and the valley was once a major stop on the incense trade routes linking Arabia to the Mediterranean.</p>
+        
+        <p>The highlight is <strong>Hegra</strong>, Saudi Arabia's first UNESCO World Heritage Site, with more than 100 monumental tombs carved into the rock by the Nabataeans, the same civilisation that built Petra.</p>
+        
+        <ul>
+          <li><strong>Hegra:</strong> Nabataean tombs carved in sandstone cliffs</li>
+          <li><strong>Elephant Rock:</strong> a natural rock arch, best visited at sunset</li>
+          <li><strong>AlUla Old Town:</strong> a maze of historic mud-brick houses</li>
+          <li><strong>Maraya:</strong> a mirrored concert hall that reflects the desert</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>October to March</strong>, when days are warm and nights are cool. Flights land at AlUla International Airport (ULH), just a short drive from the main sites.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: AlUla

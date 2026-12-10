@@ -1,0 +1,40 @@
+﻿---
+ID: "7b83f633-c271-4dc2-9ff0-7ddd98bf82fa"
+Parent: "e7aa6a3a-fd93-48b3-abc7-669c7e579721"
+Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Medina/Data/Medina hero"
+BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "edd737e6-7d5b-4082-a128-862f8480d4e4"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{D64096E5-E84B-4018-9BB7-EB763F22D0CA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T145840Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: Medina
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b2cac376-5cc3-4fda-86bb-3c2be84c5a79"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T145840Z

@@ -1,0 +1,23 @@
+﻿---
+ID: "31da6287-d720-49aa-8514-a3ffacd0d565"
+Parent: "2e31fe34-28ee-4b65-bfd5-558dfd896b09"
+Template: "9a0f0f0a-a48a-46bc-96ce-d09effd05acc"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Airports"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261130T152949Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "bd598970-06f2-4306-b84c-4e04774a98f1"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T152949Z

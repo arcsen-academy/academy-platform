@@ -1,0 +1,125 @@
+﻿---
+ID: "989cdbd8-7e20-48ea-bdaa-c486c199bc67"
+Parent: "02414595-2f5b-491b-93c6-bc6f29dfb634"
+Template: "582ab19f-3f4b-4298-9985-6e96702c8613"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Jeddah"
+BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
+SharedFields:
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{2ED29763-45DA-4DD5-AEC9-9EF913B06F4B}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "52207059-657f-454a-9aa0-9f74b9d855dc"
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{0E46ADA7-D970-48CD-A6C9-2CED41143C7B}"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{00EB7BA2-3C03-465E-A73E-260F70480657}"
+              s:ds="90b71fff-1aa0-4382-96b0-46e0341fbfd1"
+              s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+              s:par="ShowDiscountBadge&amp;FieldNames=%7B5529D80E-22E2-4FB0-9747-3737DEE59373%7D&amp;CSSStyles"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261205T100422Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "c57a82b5-7d56-424c-a834-e5b4c9efd863"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: رحلات جدة | فالكون إير
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: جدة
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261205T100920Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: سافر إلى جدة مع فالكون إير واستمتع بكورنيش البحر الأحمر ومنطقة البلد التاريخية وعطلات نهاية الأسبوع السهلة.
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
+      Hint: __Final Renderings
+      Value: |
+        <r xmlns:p="p" xmlns:s="s"
+          p:p="1">
+          <d
+            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+            <r
+              uid="{F25BDCD2-3B30-4D72-8E36-74747BD2268C}"
+              p:before="*"
+              s:ds="{4DF52EAA-F2C6-429A-B7BF-52067CF9D4B5}"
+              s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+              s:par="Dark Background"
+              s:ph="headless-main" />
+            <r
+              uid="{6597D0B8-3D8D-4EC6-8820-F8A717097EDF}"
+              p:after="*[1=2]"
+              s:ds="90b71fff-1aa0-4382-96b0-46e0341fbfd1"
+              s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+              s:par="ShowDiscountBadge&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
+              s:ph="headless-main" />
+          </d>
+        </r>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261202T085308Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Jeddah
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "aa877c4e-dbe7-4313-b5a4-c3c6d9a869ce"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Jeddah flights | Falcon Air
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: Jeddah
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T145508Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: "Fly to Jeddah with Falcon Air for the Red Sea corniche, historic Al-Balad and easy weekend breaks."

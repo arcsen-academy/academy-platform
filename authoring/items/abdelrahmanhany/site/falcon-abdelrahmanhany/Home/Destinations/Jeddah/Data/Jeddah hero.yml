@@ -1,0 +1,35 @@
+﻿---
+ID: "4df52eaa-f2c6-429a-b7bf-52067cf9d4b5"
+Parent: "ad720745-37b3-43f1-a48d-7f42a64dd878"
+Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Jeddah/Data/Jeddah hero"
+BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
+SharedFields:
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{D64096E5-E84B-4018-9BB7-EB763F22D0CA}"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261202T085310Z
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: Jeddah
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "986846a3-53ef-49c1-8199-ac1a6a6c6931"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{CA25C271-6DBE-42D8-94F9-ECAD7CF7B3AA}" />
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T122939Z

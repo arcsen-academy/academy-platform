@@ -1,0 +1,23 @@
+﻿---
+ID: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Parent: "2e31fe34-28ee-4b65-bfd5-558dfd896b09"
+Template: "fff5527b-55c1-4a6e-a12b-e2e66f867364"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T201740Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ec95cad0-de5e-4575-b0d4-e492d52dfd93"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261124T201740Z

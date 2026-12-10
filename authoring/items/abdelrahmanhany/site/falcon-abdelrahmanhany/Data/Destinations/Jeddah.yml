@@ -1,0 +1,113 @@
+﻿---
+ID: "b335ac91-b2c2-4f18-8fe8-eaeece7feb0f"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Jeddah"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 690
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{BEB9BE31-256C-4B28-8380-E765692FA2AD}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{2B7E0CDF-0CD0-4EF5-9BA2-B270F32A2043}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d92e00b5-0a35-4a66-88b4-f608cd3eb5d2"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: مدينة ساحلية تُعدّ بوابة البحر الأحمر، وتضم حي البلد التاريخي.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T204107Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{CA25C271-6DBE-42D8-94F9-ECAD7CF7B3AA}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a3f3b338-363a-470f-8893-4156cff105e8"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261127T003330Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <div dir="rtl">
+        <p><strong>جدة</strong> هي المدينة الرئيسية للمملكة العربية السعودية على ساحل <strong>البحر الأحمر</strong>، وظلّت ميناءً تجارياً منذ قرون. وبصفتها بوابة الحجاج والمعتمرين إلى مكة المكرمة، كانت دائماً من أكثر مدن المنطقة ترحيباً وتنوعاً.</p>
+        
+        <p>تجمع جدة بين بلدة تاريخية عريقة وواجهة بحرية طويلة ومشهد متنامٍ للمطاعم والفنون. يمكنك التجول في أزقة عمرها قرون، ومشاهدة الغروب على البحر، والغوص بين الشعاب المرجانية الملونة في البحر الأحمر.</p>
+        
+        <ul>
+          <li><strong>جدة التاريخية (البلد):</strong> حيّ مُدرج في قائمة اليونسكو، يشتهر ببيوت الحجر المرجاني ورواشينها الخشبية المنقوشة</li>
+          <li><strong>كورنيش جدة:</strong> واجهة بحرية طويلة تضم حدائق وشواطئ ومجسمات فنية في الهواء الطلق</li>
+          <li><strong>نافورة الملك فهد:</strong> من أعلى النوافير في العالم، وتُضاء ليلاً</li>
+          <li><strong>الغوص في البحر الأحمر:</strong> شعاب مرجانية ومياه صافية على مقربة من الساحل</li>
+        </ul>
+        
+        <p>أفضل وقت للزيارة من <strong>نوفمبر إلى مارس</strong>، حين تخف الحرارة والرطوبة. تهبط الرحلات في مطار الملك عبدالعزيز الدولي (JED) شمال وسط المدينة.</p>
+        </div>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: جدة
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: "Red Sea gateway city with the historic Al-Balad district."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T202413Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{CA25C271-6DBE-42D8-94F9-ECAD7CF7B3AA}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5440e8d7-6219-40d0-9621-91dc63694041"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163735Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Jeddah</strong> is Saudi Arabia's main city on the <strong>Red Sea</strong> and has been a trading port for centuries. As the gateway for pilgrims travelling to Makkah, it has long been one of the most welcoming and diverse cities in the region.</p>
+        
+        <p>Jeddah combines a historic old town with a long seaside promenade and a growing food and arts scene. You can walk through centuries-old streets, watch the sunset over the sea, and dive among the colourful reefs of the Red Sea.</p>
+        
+        <ul>
+          <li><strong>Al-Balad:</strong> the UNESCO-listed historic district, known for coral-stone houses with carved wooden balconies</li>
+          <li><strong>Jeddah Corniche:</strong> a long waterfront with parks, beaches and outdoor sculptures</li>
+          <li><strong>King Fahd's Fountain:</strong> one of the tallest fountains in the world, lit up at night</li>
+          <li><strong>Red Sea diving:</strong> coral reefs and clear water just off the coast</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>November to March</strong>, when the heat and humidity ease. Flights land at King Abdulaziz International Airport (JED), north of the city centre.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Jeddah

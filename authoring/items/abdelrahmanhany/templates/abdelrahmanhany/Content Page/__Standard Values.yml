@@ -1,0 +1,30 @@
+﻿---
+ID: "525fb36a-a687-49ef-bd21-87d72f30e9f6"
+Parent: "519abac4-291f-4afb-8131-1027ff64d3c5"
+Template: "519abac4-291f-4afb-8131-1027ff64d3c5"
+Path: /sitecore/templates/Project/abdelrahmanhany/Content Page/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: 
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "d7ef8a79-aba2-4a7c-972d-46722249db55"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T143300Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "33f35192-bcc7-4f08-9cd8-c75b0dd7f5c8"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T143603Z
