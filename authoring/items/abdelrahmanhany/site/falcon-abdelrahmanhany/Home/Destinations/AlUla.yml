@@ -98,18 +98,18 @@ Languages:
               s:par="FieldNames=%7B444A40E9-A083-46CC-88F6-AE984B4D3880%7D&amp;Include in schema=0&amp;RenderingIdentifier&amp;Styles&amp;CSSStyles&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;DynamicPlaceholderId=1"
               s:ph="headless-main" />
             <r
+              uid="{FC14E2D6-09E7-4B84-A819-7B6058C374B5}"
+              p:after="r[@uid='{29885E7D-52DB-4635-BE66-E63C97CFAF88}']"
+              s:ds="{7059CD22-AEEC-4628-8DC1-43538CE2CAA4}"
+              s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+              s:par="Dark Background=1"
+              s:ph="headless-main" />
+            <r
               uid="{A76065CC-7DD5-44BB-9656-BF628DE4AD31}"
               p:after="*[1=2]"
               s:ds="a618ec7c-3cc3-4e51-a62f-2d0ab965cb23"
               s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
               s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
-              s:ph="headless-main" />
-            <r
-              uid="{FC14E2D6-09E7-4B84-A819-7B6058C374B5}"
-              p:before="*"
-              s:ds="{7059CD22-AEEC-4628-8DC1-43538CE2CAA4}"
-              s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
-              s:par="Dark Background=1"
               s:ph="headless-main" />
           </d>
         </r>
@@ -121,7 +121,7 @@ Languages:
       Value: AlUla
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "e29f6a28-08da-4771-8493-2284e13b5df7"
+      Value: "06bd712d-63fa-42ca-baf2-88a157f44f9e"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
@@ -134,7 +134,7 @@ Languages:
       Value: AlUla
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T145442Z
+      Value: 20261210T165715Z
     - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
       Hint: Meta Description
       Value: Fly to AlUla with Falcon Air and explore Hegra, sandstone canyons and starlit desert winters.

@@ -8,9 +8,13 @@ SharedFields:
 - ID: "55faae90-3bba-4f7f-96fe-13c3f40055ff"
   Hint: Signature
   Value: header
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{58965D3B-1222-4ADF-9734-7EE1D6E66C8B}" />
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "24e000d7-04a8-4622-bb8a-b18f3fe9de66"
+  Value: "ee79df33-2e7a-41bd-b5e9-a781d1039661"
 - ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
   Hint: __Renderings
   Value: |
@@ -19,11 +23,11 @@ SharedFields:
       <d
         id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
         <r
-          uid="{C1FE03CE-1810-4619-B1FA-675900F7F91E}"
+          uid="{6B1C4E2A-3D5F-4A7B-9C8D-1E2F3A4B5C6D}"
           p:before="*"
-          s:ds="local:/Data/Title"
-          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
-          s:par="?Styles=%7b26DAEEAB-9344-494B-B3BF-70CD0CE73285%7d&amp;FieldNames=%7b444A40E9-A083-46CC-88F6-AE984B4D3880%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d%7c%7b81225C08-5783-4BED-A86A-AB2B87198885%7d"
+          s:ds="{8B89512B-308A-4356-B72A-94AE30E84798}"
+          s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
+          s:par="?GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d"
           s:ph="headless-header" />
         <r
           uid="{2E72F5C8-55BD-4EC8-8029-FF46CD062052}"
@@ -54,11 +58,11 @@ Languages:
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "ddc8a23e-b2d0-4079-8046-d115fac3c95e"
+      Value: "01bdfed7-03cb-4add-a3f3-6be0d20a53b2"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261124T150934Z
+      Value: 20261210T164315Z

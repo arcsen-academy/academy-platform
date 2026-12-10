@@ -53,7 +53,17 @@ Why: Home and all my existing pages use the same Page template, so insert option
 
 ## Page design mapping
 
-Path I used: _fill in after 3.3_ (e.g. Page builder → Design → Page designs, or /sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Presentation/Page Designs)
+Path I used: /sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Presentation/Page Designs, field "Template to design mapping" (TemplatesMapping, section Designing).
+
+| Page template | Page design |
+| --- | --- |
+| Page (Home only) | Landing design |
+| Destination Page | Destination design |
+| Destinations Landing | Landing design |
+| Landing Page | Landing design |
+| Content Page | Content design |
+
+Header and Footer already existed from the Basic site template, so I edited them instead of creating duplicates.
 
 ## ./Data vs Data/
 
