@@ -44,6 +44,12 @@ export default async function Page({ params }: PageProps) {
     }
   } else {
     page = await client.getPage(path ?? [], { site, locale });
+    if (!page && locale !== scConfig.defaultLanguage) {
+      page = await client.getPage(path ?? [], {
+        site,
+        locale: scConfig.defaultLanguage,
+      });
+    }
   }
 
   // If the page is not found, return a 404
@@ -76,8 +82,8 @@ export const generateStaticParams = async () => {
     const defaultSite = scConfig.defaultSite;
     const allowedSites = defaultSite
       ? sites
-          .filter((site: SiteInfo) => site.name === defaultSite)
-          .map((site: SiteInfo) => site.name)
+        .filter((site: SiteInfo) => site.name === defaultSite)
+        .map((site: SiteInfo) => site.name)
       : sites.map((site: SiteInfo) => site.name);
 
     return await client.getAppRouterStaticParams(
@@ -139,7 +145,13 @@ export const generateMetadata = async ({
   const canonicalUrl = baseUrl ? `${baseUrl}${pathSegment}` : undefined;
 
   // The same call as for rendering the page. Should be cached by default react behavior
-  const page = await client.getPage(path ?? [], { site, locale });
+  let page = await client.getPage(path ?? [], { site, locale });
+  if (!page && locale !== scConfig.defaultLanguage) {
+    page = await client.getPage(path ?? [], {
+      site,
+      locale: scConfig.defaultLanguage,
+    });
+  }
   const route = page?.layout.sitecore.route;
 
   return {

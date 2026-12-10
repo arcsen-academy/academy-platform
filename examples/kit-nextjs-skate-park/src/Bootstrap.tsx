@@ -13,6 +13,10 @@ const Bootstrap = ({
   isPreviewMode: boolean;
 }): JSX.Element | null => {
   useEffect(() => {
+    const isAr = window.location.pathname.startsWith('/ar');
+    document.documentElement.lang = isAr ? 'ar-EG' : 'en';
+    document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+
     if (process.env.NODE_ENV === 'development') {
       console.debug('Browser Events SDK is not initialized in development environment');
       return;
