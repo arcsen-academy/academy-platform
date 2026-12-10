@@ -14,7 +14,7 @@ import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "src/lib/utils";
-
+import HtmlDir from "src/HtmlDir";
 type PageProps = {
   params: Promise<{
     site: string;
@@ -47,7 +47,7 @@ export default async function Page({ params }: PageProps) {
   }
 
   // If the page is not found, return a 404
-  if (!page) {
+  if (!page) { 
     notFound();
   }
 
@@ -60,6 +60,7 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <NextIntlClientProvider>
+    <HtmlDir locale={locale} />
       <Providers page={page} componentProps={componentProps}>
         <Layout page={page} baseUrl={baseUrl || undefined} />
       </Providers>
