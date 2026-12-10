@@ -1,21 +1,28 @@
+
 import "./globals.css";
 import { Roboto } from "next/font/google";
+import { getLocale } from "next-intl/server";
 
 // Configure the font
 const roboto = Roboto({
-  subsets: ["latin"], // required subset
-  weight: ["300", "400", "500", "700"], // weights you need
-  display: "swap", // ensures non-blocking text rendering
-  variable: "--font-roboto", // optional CSS variable for easier usage
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "700"],
+  display: "swap",
+  variable: "--font-roboto",
 });
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const locale = await getLocale();
+  const dir = locale.startsWith("ar-EG") ? "rtl" : "ltr";
+  //const dir = locale === 'ar-EG' ? 'rtl' : 'ltr';
+
+
   return (
-    <html lang="en" className={roboto.variable}>
+    <html lang={locale} dir={dir} className={roboto.variable}>
       <head>
         <link
           rel="preconnect"
