@@ -14,11 +14,17 @@ export default getRequestConfig(async ({ requestLocale }: GetRequestConfigParams
   const [parsedSite, parsedLocale] = requested?.split('_') || [];
   const locale = hasLocale(routing.locales, parsedLocale) ? parsedLocale : routing.defaultLocale;
 
+  // Entries that have no version in the requested language fall back to the default language,
+  // so a phrase translated only in English is still shown instead of a missing key.
+  const [defaultPhrases, localePhrases] = await Promise.all([
+    locale === routing.defaultLocale
+      ? Promise.resolve({})
+      : client.getDictionary({ locale: routing.defaultLocale, site: parsedSite }),
+    client.getDictionary({ locale, site: parsedSite }),
+  ]);
+
   const messages: Record<string, object> = {};
-  messages[parsedSite] = await client.getDictionary({
-    locale,
-    site: parsedSite,
-  });
+  messages[parsedSite] = { ...defaultPhrases, ...localePhrases };
 
   return {
     locale,
