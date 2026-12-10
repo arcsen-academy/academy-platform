@@ -1,0 +1,139 @@
+# Falcon Air Edge query pack (halakhalil)
+# Every query below was run in the Delivery IDE (https://edge.sitecorecloud.io/api/graphql/ide)
+# against the "SitecoreAI: demo" environment after publishing.
+# No tokens or Context IDs are stored in this file: add the sc_apikey header in the IDE.
+# Note: this site's Arabic language code is ar-EG (language: "ar" returns null).
+
+
+# 1. ITEM: one destination by path, with a shared field and a Droplink resolved through jsonValue.
+query DestinationItem {
+  item(path: "/sitecore/content/halakhalil/falcon-halakhalil/Data/Destinations/AlUla", language: "en") {
+    id
+    name
+    summary: field(name: "Summary") { value }
+    price: field(name: "From Price") { value }
+    region: field(name: "Region") { jsonValue }
+  }
+}
+
+
+# 2. CHILDREN: all published destinations with their From Price (returned 9 before Amman was approved, 10 after).
+query AllDestinations {
+  item(path: "/sitecore/content/halakhalil/falcon-halakhalil/Data/Destinations", language: "en") {
+    children(first: 20) {
+      total
+      results {
+        name
+        price: field(name: "From Price") { value }
+      }
+    }
+  }
+}
+
+
+# 2a. PAGING, page 1: first 3 destinations. pageInfo.hasNext is true, so copy endCursor into page 2.
+query DestinationsPage1 {
+  item(path: "/sitecore/content/halakhalil/falcon-halakhalil/Data/Destinations", language: "en") {
+    children(first: 3) {
+      total
+      pageInfo { hasNext endCursor }
+      results { name }
+    }
+  }
+}
+# Result: Abha, AlUla, Amman (total 10); hasNext: true.
+
+
+# 2b. PAGING, page 2: the next 3, using page 1's endCursor as "after".
+query DestinationsPage2 {
+  item(path: "/sitecore/content/halakhalil/falcon-halakhalil/Data/Destinations", language: "en") {
+    children(first: 3, after: "eyJzZWFyY2hBZnRlciI6WzEwMCwiL3NpdGVjb3JlL2NvbnRlbnQvaGFsYWtoYWxpbC9mYWxjb24taGFsYWtoYWxpbC9kYXRhL2Rlc3RpbmF0aW9ucy9hbW1hbiIsIkRFQ0VEQkUzNkE0MzQwMjM4MTU5NEY4RUE2OTcyNDk4Il0sImNvdW50IjozfQ==") {
+      total
+      pageInfo { hasNext endCursor }
+      results { name }
+    }
+  }
+}
+# Result: Cairo, Dubai, Istanbul; hasNext: true. A cursor is only valid for the content it was issued for:
+# after the next publish, run page 1 again and copy the new endCursor.
+
+
+# 3. SEARCH BY TEMPLATE: only Offers, only in Arabic, only inside my site.
+# Template ID of /sitecore/templates/Project/halakhalil/Offer, lower case, no braces or dashes.
+# _path CONTAINS the falcon-halakhalil site root ID, so other students' offers are excluded.
+query OffersInArabic {
+  search(
+    where: { AND: [
+      { name: "_templates", value: "9d7294ce44d04e59ad43d46a02f4abd7", operator: CONTAINS }
+      { name: "_language", value: "ar-EG" }
+      { name: "_path", value: "0d5fd57a4eeb4a4d90cd09aca898c2fd", operator: CONTAINS }
+    ] }
+    first: 10
+  ) {
+    total
+    results {
+      name
+      path
+      title: field(name: "Title") { value }
+    }
+  }
+}
+# Result: total 1, "AlUla Winter Escape" with title "عرض شتاء العلا" (the only offer with an Arabic version).
+
+
+# 4. LAYOUT IN ARABIC: the AlUla page as the head app receives it in Arabic.
+query AlUlaLayoutArabic {
+  layout(site: "falcon-halakhalil", routePath: "/destinations/alula", language: "ar-EG") {
+    item { rendered }
+  }
+}
+# headless-main contains: Hero (Heading "العلا"), OfferCard, Promo (AlUla intro, Arabic),
+# Faq with fields.items[3] (first question "ما أفضل وقت لزيارة العلا؟").
+
+
+# 5. ROUTES: every published page of the site (used for sitemaps and static generation).
+query SiteRoutes {
+  site {
+    siteInfo(site: "falcon-halakhalil") {
+      routes(language: "en", first: 30) {
+        total
+        results {
+          routePath
+          route { name }
+        }
+      }
+    }
+  }
+}
+# Result: 14 routes: /, /destinations (+ alula, jeddah, riyadh, muscat, petra, amman), /offers,
+# /travel-info (+ baggage, check-in), /about-us, /contact. /destinations/amman was missing until it was approved (Part 1.3); it is included after approval and publishing.
+
+
+# 6. REDIRECTS: the site's redirect maps.
+query SiteRedirects {
+  site {
+    siteInfo(site: "falcon-halakhalil") {
+      redirects {
+        pattern
+        target
+        redirectType
+        isQueryStringPreserved
+        locale
+      }
+    }
+  }
+}
+# Result: [] (no redirect maps are configured for this site yet), which is not an error.
+
+
+# 7. PREVIEW vs DELIVERY: the same item query in both IDEs.
+query OfferDiscount {
+  item(path: "/sitecore/content/halakhalil/falcon-halakhalil/Data/Offers/Cairo Spring Getaway", language: "en") {
+    name
+    discount: field(name: "Discount Percent") { value }
+  }
+}
+# I changed Discount Percent from 20 to 25, saved, and did NOT approve or publish.
+# Preview returned "25": it reads the saved item in the master database.
+# Delivery returned "20": it only returns what was last published to Experience Edge.
+# I then set it back to 20.
