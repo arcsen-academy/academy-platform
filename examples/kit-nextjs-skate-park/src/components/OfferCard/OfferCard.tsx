@@ -1,4 +1,5 @@
-import { Text, RichText, DateField, Field, RichTextField } from '@sitecore-content-sdk/nextjs';
+import { Text, RichText, DateField, Field, RichTextField, Page } from '@sitecore-content-sdk/nextjs';
+import { useTranslations } from 'next-intl';
 
 type DestinationField =
     | Field<string>
@@ -9,6 +10,7 @@ type DestinationField =
 
 type OfferCardProps = {
     params: { [key: string]: string };
+    page?: Page;
     fields?: {
         title?: Field<string>;
         Destination?: DestinationField;
@@ -28,7 +30,9 @@ const renderDestination = (destination?: DestinationField, className = '') => {
     return label ? <span className={className}>{label}</span> : null;
 };
 
-export const Default = ({ params, fields }: OfferCardProps) => {
+export const Default = ({ params, page, fields }: OfferCardProps) => {
+    const t = useTranslations(page?.siteName);
+
     if (!fields) {
         return (
             <article className="mx-auto w-full max-w-4xl rounded-3xl border-2 border-dashed border-slate-300 bg-slate-50 p-10 text-center text-base font-medium text-slate-500">
@@ -70,7 +74,7 @@ export const Default = ({ params, fields }: OfferCardProps) => {
                 <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-base font-medium text-slate-600 md:text-lg">
                     {fields['Valid from'] && (
                         <span suppressHydrationWarning>
-                            From <DateField field={fields['Valid from']} />
+                            {t('FromPrice')} <DateField field={fields['Valid from']} />
                         </span>
                     )}
                     {fields['Valid from'] && fields['Valid until'] && (
@@ -78,7 +82,7 @@ export const Default = ({ params, fields }: OfferCardProps) => {
                     )}
                     {fields['Valid until'] && (
                         <span suppressHydrationWarning>
-                            Until <DateField field={fields['Valid until']} />
+                            {t('ValidUntil')} <DateField field={fields['Valid until']} />
                         </span>
                     )}
                 </div>

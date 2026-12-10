@@ -1,12 +1,11 @@
 import "./globals.css";
 import { Roboto } from "next/font/google";
 
-// Configure the font
 const roboto = Roboto({
-  subsets: ["latin"], // required subset
-  weight: ["300", "400", "500", "700"], // weights you need
-  display: "swap", // ensures non-blocking text rendering
-  variable: "--font-roboto", // optional CSS variable for easier usage
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "700"],
+  display: "swap",
+  variable: "--font-roboto",
 });
 
 export default function RootLayout({
@@ -15,8 +14,19 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={roboto.variable}>
+    <html lang="en" dir="ltr" className={roboto.variable} suppressHydrationWarning>
       <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                var isAr = window.location.pathname.startsWith('/ar');
+                document.documentElement.lang = isAr ? 'ar-EG' : 'en';
+                document.documentElement.dir = isAr ? 'rtl' : 'ltr';
+              })();
+            `,
+          }}
+        />
         <link
           rel="preconnect"
           href="https://edge-platform.sitecorecloud.io"
