@@ -37,6 +37,17 @@ export default async function Page({ params }: PageProps) {
   if (draft.isEnabled) {
     const headers = await nextHeaders();
     const previewData = client.getPreviewData(headers);
+    // In the editors the URL locale is not the language being edited, so follow the preview data
+    // for the dictionary and locale-aware formatting.
+    if (previewData && typeof previewData === "object") {
+      const { language: editingLanguage, site: editingSite } = previewData as {
+        language?: string;
+        site?: string;
+      };
+      if (editingLanguage) {
+        setRequestLocale(`${editingSite || site}_${editingLanguage}`);
+      }
+    }
     if (isDesignLibraryPreviewData(previewData)) {
       page = await client.getDesignLibraryData(previewData);
     } else {
