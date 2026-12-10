@@ -2,7 +2,7 @@
 ID: "b9794bda-1e5e-4386-a0f4-7c9b7ef61151"
 Parent: "02414595-2f5b-491b-93c6-bc6f29dfb634"
 Template: "582ab19f-3f4b-4298-9985-6e96702c8613"
-Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Cairo"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/destinations/cairo"
 BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
 SharedFields:
 - ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
@@ -20,15 +20,28 @@ SharedFields:
   Value: "{0E46ADA7-D970-48CD-A6C9-2CED41143C7B}"
 Languages:
 - Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "8f3dc168-b575-41a8-b58d-6dac6a091ee6"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: القاهرة
   Versions:
   - Version: 1
     Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20261210T123047Z
     - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
       Hint: __Workflow state
-      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: القاهرة
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -39,7 +52,7 @@ Languages:
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "f26ea913-62b5-4bfd-8aee-95faf1693134"
+      Value: "c4c44052-970e-4cfb-970a-6f3262e43034"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
@@ -47,13 +60,23 @@ Languages:
     - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
       Hint: Meta Title
       Value: رحلات طيران إلى القاهرة (CAI) | احجز سفرك لمصر الآن
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: القاهرة
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T123101Z
+      Value: 20261210T184932Z
     - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
       Hint: Meta Description
       Value: احجز رحلتك إلى القاهرة واستمتع بزيارة أهرامات الجيزة، المتحف المصري الكبير، القاهرة التاريخية، وسحر النيل مع رحلات مريحة وربط مثالي لوجهتك القادمة.
 - Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "0518bfa4-4e80-4e6b-965e-486987647ef7"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Cairo
   Versions:
   - Version: 1
     Fields:
@@ -94,7 +117,7 @@ Languages:
       Value: Cairo
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "e4763732-be9b-4cf3-a0a2-eacb56b6854f"
+      Value: "4dabf16f-b91d-4ec9-ba92-5327cba3af32"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
@@ -107,7 +130,7 @@ Languages:
       Value: Cairo
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T145452Z
+      Value: 20261210T175407Z
     - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
       Hint: Meta Description
       Value: Book your flight to Cairo, Egypt. Explore the Pyramids of Giza, the Grand Egyptian Museum, historic Old Cairo, and the Nile with seamless connections.

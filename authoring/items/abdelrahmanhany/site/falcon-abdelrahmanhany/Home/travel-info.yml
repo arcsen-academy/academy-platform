@@ -1,0 +1,130 @@
+﻿---
+ID: "89cd0e98-3fa5-4341-b978-112ef50b6c8b"
+Parent: "52b9e60a-5693-418b-8698-03bea7140523"
+Template: "6a03c549-701d-4a6d-9f64-02fbb141275c"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/travel-info"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{8437C2E8-52C5-414C-BBF6-02FFC18B032D}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "33c525f6-274a-46d5-ae58-5f4ec8462d10"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{950DA4EC-9C13-418E-9174-3A1D6EA31A59}"
+          p:before="*"
+          s:ds="{4CCB021C-9AE1-4E59-8943-350489CB5D80}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
+          s:ph="headless-main" />
+        <r
+          uid="{40308627-B76D-474A-B155-367E7F639491}"
+          p:after="r[@uid='{950DA4EC-9C13-418E-9174-3A1D6EA31A59}']"
+          s:ds="{6B651965-255B-454A-B201-7FCC9EFA19B2}"
+          s:id="{4956263D-1195-4D6E-931B-800EA625FF6F}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D"
+          s:ph="headless-main" />
+      </d>
+    </r>
+Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "1b714309-e45a-4ec4-a00e-4b3068468382"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: معلومات السفر
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T174631Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: معلومات السفر
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "5f98c90a-b881-451e-9c87-90f53b39dcfa"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: معلومات السفر · فالكون إير
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: معلومات السفر
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T185217Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: "كل ما تحتاجه قبل السفر مع فالكون إير: وزن الأمتعة المسموح به ومواعيد إنهاء الإجراءات."
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "eab0b092-2718-4057-8c5b-29cef61243eb"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Travel info
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175414Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Travel info
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b1056523-5611-4d0c-83f3-6b9d1f01bef9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Travel info · Falcon Air
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: Travel info
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184247Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: "Everything you need before you fly with Falcon Air: baggage allowance and check-in times."

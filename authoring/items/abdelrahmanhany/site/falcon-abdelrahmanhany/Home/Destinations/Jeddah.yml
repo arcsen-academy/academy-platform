@@ -2,7 +2,7 @@
 ID: "989cdbd8-7e20-48ea-bdaa-c486c199bc67"
 Parent: "02414595-2f5b-491b-93c6-bc6f29dfb634"
 Template: "582ab19f-3f4b-4298-9985-6e96702c8613"
-Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Jeddah"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/destinations/jeddah"
 BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
 SharedFields:
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
@@ -17,6 +17,13 @@ SharedFields:
   Value: "{0E46ADA7-D970-48CD-A6C9-2CED41143C7B}"
 Languages:
 - Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "847428e4-b310-418d-9dd2-ae4f98b00529"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: جدة
   Versions:
   - Version: 1
     Fields:
@@ -41,6 +48,9 @@ Languages:
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20261205T100422Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: جدة
     - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
       Hint: __Owner
       Value: |
@@ -51,7 +61,7 @@ Languages:
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "c57a82b5-7d56-424c-a834-e5b4c9efd863"
+      Value: "908d2b77-b373-4c73-a712-99db4f88c612"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
@@ -64,11 +74,18 @@ Languages:
       Value: جدة
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261205T100920Z
+      Value: 20261210T175847Z
     - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
       Hint: Meta Description
       Value: سافر إلى جدة مع فالكون إير واستمتع بكورنيش البحر الأحمر ومنطقة البلد التاريخية وعطلات نهاية الأسبوع السهلة.
 - Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "f9ab2c69-2a4d-4df7-9266-2cc41c846f49"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Jeddah
   Versions:
   - Version: 1
     Fields:
@@ -106,7 +123,7 @@ Languages:
       Value: Jeddah
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "aa877c4e-dbe7-4313-b5a4-c3c6d9a869ce"
+      Value: "aa111394-8e6d-4175-b84d-1f11a21c014d"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
@@ -119,7 +136,7 @@ Languages:
       Value: Jeddah
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T145508Z
+      Value: 20261210T175409Z
     - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
       Hint: Meta Description
       Value: "Fly to Jeddah with Falcon Air for the Red Sea corniche, historic Al-Balad and easy weekend breaks."

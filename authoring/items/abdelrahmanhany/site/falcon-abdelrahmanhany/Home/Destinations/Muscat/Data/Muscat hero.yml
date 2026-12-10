@@ -2,7 +2,7 @@
 ID: "b31785e8-95e1-45ee-a1c7-78e85d8ca458"
 Parent: "92141757-b45c-45b7-89e0-655c0eed8b8b"
 Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
-Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Muscat/Data/Muscat hero"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/destinations/muscat/Data/Muscat hero"
 BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
 SharedFields:
 - ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
@@ -15,26 +15,77 @@ SharedFields:
   Hint: __Originator
   Value: "{D64096E5-E84B-4018-9BB7-EB763F22D0CA}"
 Languages:
-- Language: en
+- Language: "ar-EG"
   Versions:
   - Version: 1
     Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-      Value: 20261210T145729Z
+      Value: 20261210T183726Z
     - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
       Hint: __Workflow state
-      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
     - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
       Hint: Heading
-      Value: Muscat
+      Value: مسقط
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "37adb1f2-249a-40b1-8a08-64696a2c1209"
+      Value: "7d854a82-3882-4209-b18e-f823de78734b"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{9BAD3DAA-9E2F-474D-9D2B-15AB557AAC5C}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: ساحل أبيض وجبال في الأفق وجامع السلطان قابوس الأكبر.
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
+      Value: 20261210T185138Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
       Value: 20261210T145729Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: Muscat
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a80783ce-89eb-49ff-90c0-cec765a9ddf3"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{9BAD3DAA-9E2F-474D-9D2B-15AB557AAC5C}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: A white coastline, mountains on the horizon and the Sultan Qaboos Grand Mosque.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T185133Z

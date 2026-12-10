@@ -1,0 +1,87 @@
+﻿---
+ID: "7de557ab-4fab-4089-856b-bc1c43ae9945"
+Parent: "446dccee-f6b3-40d9-9c1c-90471f25c51d"
+Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/about-us/Data/About us hero"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b9ae9483-ba21-4609-8d11-586e6086907b"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T183637Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: عن فالكون إير
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ff387ac3-305f-4c71-9f10-6776b62bac7b"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{C3F513AC-87C9-4ACF-A70E-AAE3D2EAB391}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: شركة طيران خليجية بترحيب عائلي.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184831Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T183637Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: About Falcon Air
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "d52935c7-3a00-41e4-aa56-51e1a4a15ab0"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{C3F513AC-87C9-4ACF-A70E-AAE3D2EAB391}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: A Gulf airline with a family welcome.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184825Z

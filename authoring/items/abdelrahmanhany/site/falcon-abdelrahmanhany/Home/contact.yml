@@ -1,0 +1,130 @@
+﻿---
+ID: "688a4bce-775c-4f91-9de9-8cc4ca01d4f7"
+Parent: "52b9e60a-5693-418b-8698-03bea7140523"
+Template: "519abac4-291f-4afb-8131-1027ff64d3c5"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/contact"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{AE12DB4F-8AC6-4B1A-9C67-40ACFE9F597C}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "fa58aade-920f-4a4f-9399-9df4c1b2e627"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{DA9091BA-2A7A-491C-A267-BB0CD5C4E643}"
+          p:before="*"
+          s:ds="{520E2C9E-D4EC-42A2-92E9-8A54607D0931}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
+          s:ph="headless-main" />
+        <r
+          uid="{D22113C7-3D43-419F-BDD7-B55BFA52D894}"
+          p:after="r[@uid='{DA9091BA-2A7A-491C-A267-BB0CD5C4E643}']"
+          s:ds="{80D9F497-042E-43EF-AC76-ACBD0D9D4AF5}"
+          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+          s:par="FieldNames=%7B444A40E9-A083-46CC-88F6-AE984B4D3880%7D&amp;Include in schema=0&amp;RenderingIdentifier&amp;Styles&amp;CSSStyles&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;DynamicPlaceholderId=2"
+          s:ph="headless-main" />
+      </d>
+    </r>
+Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "5d905df9-ffc3-422e-aed5-689989490769"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: اتصل بنا
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T174727Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: اتصل بنا
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "129ad516-50d8-4291-b44a-7a861f6b28bc"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: اتصل بنا · فالكون إير
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: اتصل بنا
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184836Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: تواصل مع خدمة عملاء فالكون إير على مدار الساعة عبر البريد الإلكتروني أو الهاتف أو نموذج التواصل.
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "723090d0-7110-4499-a930-f0200e43baa6"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Contact
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175405Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Contact
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "98487d95-806c-44fd-9f5b-28317a76c560"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Contact us · Falcon Air
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: Contact
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184251Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: Reach Falcon Air customer care 24/7 by email, phone or the contact form.

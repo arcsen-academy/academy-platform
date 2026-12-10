@@ -2,7 +2,7 @@
 ID: "3f378af3-fc02-48d4-ad3d-f195dd44ec35"
 Parent: "264d9864-8260-4770-b4cc-1510e9e60d46"
 Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
-Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Dubai/Data/Dubai hero"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/destinations/dubai/Data/Dubai hero"
 BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
 SharedFields:
 - ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
@@ -15,26 +15,77 @@ SharedFields:
   Hint: __Originator
   Value: "{D64096E5-E84B-4018-9BB7-EB763F22D0CA}"
 Languages:
-- Language: en
+- Language: "ar-EG"
   Versions:
   - Version: 1
     Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
-      Value: 20261210T145806Z
+      Value: 20261210T183719Z
     - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
       Hint: __Workflow state
-      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
     - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
       Hint: Heading
-      Value: Dubai
+      Value: دبي
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "4c961477-8b4b-40a2-827b-ab5c53d1cf5a"
+      Value: "ad3668e6-dd92-44a7-b24f-d32a3cf9a478"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{4ABC92B2-D62A-4402-A43E-C5BDC926174F}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: ناطحات سحاب وكثبان صحراوية وأيام على الشاطئ في مدينة واحدة.
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
+      Value: 20261210T185010Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
       Value: 20261210T145806Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: Dubai
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "f5dfd459-2006-45e8-8da7-ddaa2e0dedd4"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{4ABC92B2-D62A-4402-A43E-C5BDC926174F}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: Skyscrapers, desert dunes and beach days in one city.
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T185006Z

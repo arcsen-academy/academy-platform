@@ -2,17 +2,100 @@
 ID: "02414595-2f5b-491b-93c6-bc6f29dfb634"
 Parent: "52b9e60a-5693-418b-8698-03bea7140523"
 Template: "5ca47167-ff75-4c8e-9b1b-a06c993fd18c"
-Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/destinations"
 SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
   Value: |
     <image mediaid="{00F65E6C-724F-40EE-9A86-E37DCE188033}" />
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "4e42dd37-598f-4b40-af0a-ce0131b553a0"
+  Value: "d410852e-5b4f-4ae6-9502-9df119aeb91b"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{4836696D-FFED-4756-895F-BF88003F545D}"
+          p:before="*"
+          s:ds="{4A9A8EB2-C32C-4E31-8497-6F7F300DB949}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
+          s:ph="headless-main" />
+        <r
+          uid="{551E803C-2D9D-4A0E-8212-71562D1BFBD5}"
+          p:after="r[@uid='{4836696D-FFED-4756-895F-BF88003F545D}']"
+          s:ds="{C1FBD494-F681-47DB-9D4A-2F22C9AF744D}"
+          s:id="{4956263D-1195-4D6E-931B-800EA625FF6F}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D"
+          s:ph="headless-main" />
+      </d>
+    </r>
 Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "5813baf3-3806-49a4-811e-c97df11cf120"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: الوجهات
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175406Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: الوجهات
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "120b4318-9527-4ced-b1b9-8c19d6f57c71"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: الوجهات · فالكون إير
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: الوجهات
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184905Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: استكشف كل المدن التي تطير إليها فالكون إير مع نصائح السفر والعروض وأفضل وقت للزيارة.
 - Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "c7c0cb6d-b5c3-4acb-9d2c-6361cf860129"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Destinations
   Versions:
   - Version: 1
     Fields:
@@ -21,19 +104,7 @@ Languages:
       Value: <r />
     - ID: "04bf00db-f5fb-41f7-8ab7-22408372a981"
       Hint: __Final Renderings
-      Value: |
-        <r xmlns:p="p" xmlns:s="s"
-          p:p="1">
-          <d
-            id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
-            <r
-              uid="{87DDE43B-A3C1-48E5-9EB2-3C20A9891ECA}"
-              s:ds="888c9b25-346f-412a-b248-2ec9ceff462f"
-              s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
-              s:par="FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D&amp;ShowDiscountBadge&amp;CSSStyles"
-              s:ph="headless-main" />
-          </d>
-        </r>
+      Value: 
     - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
       Hint: __Created
       Value: 20261130T135313Z
@@ -42,14 +113,20 @@ Languages:
       Value: Destinations
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "c8f00d20-9ce7-4c0a-8d54-a536e2902005"
+      Value: "ce955180-49fd-40e7-b3f1-263924a3d601"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Destinations · Falcon Air
     - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
       Hint: Title
       Value: Destinations
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T150834Z
+      Value: 20261210T184246Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: Explore every city Falcon Air flies to, with travel tips, offers and the best time to visit.

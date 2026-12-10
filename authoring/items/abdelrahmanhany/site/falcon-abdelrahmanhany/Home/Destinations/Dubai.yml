@@ -2,7 +2,7 @@
 ID: "3e706394-64d6-4f01-b949-2b2cba2e31cf"
 Parent: "02414595-2f5b-491b-93c6-bc6f29dfb634"
 Template: "582ab19f-3f4b-4298-9985-6e96702c8613"
-Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/Destinations/Dubai"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/destinations/dubai"
 BranchID: "6100e219-994f-45a5-8856-fa177b2df877"
 SharedFields:
 - ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
@@ -14,12 +14,92 @@ SharedFields:
     <image mediaid="{ACB0F2EA-C6F0-4FF3-89D9-93432CE690B0}" />
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "d10f37ba-35e3-4799-8c5c-feef21e42675"
+  Value: "a90c20b1-42d2-45c5-8d92-6897a00d9f06"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{39E97C7F-1028-461D-A9F1-71884333A494}"
+          p:before="*"
+          s:ds="{3F378AF3-FC02-48D4-AD3D-F195DD44EC35}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
+          s:ph="headless-main" />
+        <r
+          uid="{97DE429E-725E-47CE-AB9A-6F95BDA1F12E}"
+          p:after="r[@uid='{39E97C7F-1028-461D-A9F1-71884333A494}']"
+          s:ds="{7ADCF47E-77DE-4A92-BD49-AEB48D766CA0}"
+          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+          s:par="FieldNames=%7B444A40E9-A083-46CC-88F6-AE984B4D3880%7D&amp;Include in schema=0&amp;RenderingIdentifier&amp;Styles&amp;CSSStyles&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;DynamicPlaceholderId=2"
+          s:ph="headless-main" />
+      </d>
+    </r>
 - ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
   Hint: __Originator
   Value: "{0E46ADA7-D970-48CD-A6C9-2CED41143C7B}"
 Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "f1131f3b-1adb-43a7-933f-f03de76598ed"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: دبي
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175408Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: دبي
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4e6e37b2-c719-41d3-b9f6-dfa9778650a5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: رحلات إلى دبي · فالكون إير
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: دبي
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T185001Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: "سافر مع فالكون إير إلى دبي: ناطحات السحاب والكثبان الصحراوية والشواطئ. اطّلع على نصائح السفر والعروض الحالية."
 - Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "e1c08c94-429e-430e-bc1b-f8ad8765056b"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Dubai
   Versions:
   - Version: 1
     Fields:
@@ -34,20 +114,26 @@ Languages:
       Value: 20261210T145804Z
     - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
       Hint: __Workflow state
-      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
     - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
       Hint: NavigationTitle
       Value: Dubai
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "f8f968d3-f7c8-4f78-a6a2-a4ed5d5a799b"
+      Value: "949228a0-e31a-4880-b961-e606751c0544"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Flights to Dubai · Falcon Air
     - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
       Hint: Title
       Value: Dubai
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T165636Z
+      Value: 20261210T184956Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: "Fly Falcon Air to Dubai: skyscrapers, desert dunes and beaches. See travel tips and current offers."

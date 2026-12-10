@@ -11,13 +11,16 @@ SharedFields:
     {519ABAC4-291F-4AFB-8131-1027FF64D3C5}
     {5CA47167-FF75-4C8E-9B1B-A06C993FD18C}
     {6A03C549-701D-4A6D-9F64-02FBB141275C}
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
 - ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
   Hint: __Thumbnail
   Value: |
     <image mediaid="{D833EC9F-435A-46EF-91A7-E34130F3D963}" />
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "861d85fc-534b-4eb8-ac2d-57eb96f325e6"
+  Value: "e354cfaa-6a8a-432b-bd81-b70b9a0e5060"
 - ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
   Hint: __Renderings
   Value: |
@@ -26,53 +29,97 @@ SharedFields:
       <d
         id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
         <r
-          uid="{0EA44925-BA4F-4231-9EA5-55F79469D5A1}"
+          uid="{6B6BCF69-2FBB-4936-8D27-9D064085FB94}"
           p:before="*"
-          s:ds="local:/Data/Text 1"
-          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
-          s:par="?Styles=%7b06DC49F2-7F58-4A5B-9062-934B1E094B19%7d&amp;FieldNames=%7b444A40E9-A083-46CC-88F6-AE984B4D3880%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d%7c%7b3DC91543-36F8-452A-BACD-F98B0C21BCF9%7d%7c%7b6F83979B-4C3F-4EEC-8C64-F8DA29D83961%7d%7c%7b959FDFBB-4691-4A17-816F-7A5330B8216A%7d%7c%7b271DE3B1-089F-4977-95EC-B5E51446FC01%7d%7c%7b1B189E02-FFC9-4ADC-84E5-D2AB5F6EC0FB%7d%7c%7b175CB6DA-CF89-4D56-888C-EB79F514D12F%7d%7c%7b94BCE55D-68FC-4020-A364-176EF1AAAFFB%7d%7c%7bF4BC7C4C-175F-4EA4-A6D9-EFCD92507276%7d%7c%7b7DF615F7-0A53-42E1-A164-2B36D6126314%7d%7c%7b1FEC5EDD-5489-43F1-8C19-A092206E130D%7d%7c%7bB706790E-8CB2-4A93-B341-6E7171734B61%7d"
+          s:ds="{EFD10C7F-B2FF-41C2-840B-739A26215CFF}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
           s:ph="headless-main" />
         <r
-          uid="{F4E29A54-915F-4602-A266-9BFB0370FFFE}"
-          p:after="r[@uid='{0EA44925-BA4F-4231-9EA5-55F79469D5A1}']"
-          s:ds="local:/Data/Image 1"
-          s:id="{AB2EDBA0-3960-4F12-B765-579DC231894A}"
-          s:par="?DynamicPlaceholderId=2&amp;FieldNames=%7b8C370CE3-DD13-43CA-8A5C-942255A6DFC7%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d"
+          uid="{F91B6F07-6A78-4F40-B824-BC7D9436ABDE}"
+          p:after="r[@uid='{6B6BCF69-2FBB-4936-8D27-9D064085FB94}']"
+          s:ds="{A618EC7C-3CC3-4E51-A62F-2D0AB965CB23}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
           s:ph="headless-main" />
         <r
-          uid="{78463D41-0C1B-4EF7-81E8-DAE5C2FD49D7}"
-          p:after="r[@uid='{F4E29A54-915F-4602-A266-9BFB0370FFFE}']"
-          s:id="{7A1D9A21-B8D7-42F9-9B0B-92ABF8D1974F}"
-          s:par="?Styles=%7b81E0B18E-18D4-43DB-873B-95C9C0DB3657%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d&amp;DynamicPlaceholderId=1"
+          uid="{79C2EBFE-28A4-4228-ACAB-F55BFCB7DA3E}"
+          p:after="r[@uid='{F91B6F07-6A78-4F40-B824-BC7D9436ABDE}']"
+          s:ds="{90B71FFF-1AA0-4382-96B0-46E0341FBFD1}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
           s:ph="headless-main" />
         <r
-          uid="{81CFB8D1-39AC-48AC-B641-FF524723E176}"
-          p:after="r[@uid='{78463D41-0C1B-4EF7-81E8-DAE5C2FD49D7}']"
-          s:ds="local:/Data/Text 2"
-          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
-          s:par="?Styles=%7bC52DCD98-5091-447F-928C-7DD7D9043D90%7d&amp;FieldNames=%7b444A40E9-A083-46CC-88F6-AE984B4D3880%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d%7c%7b959FDFBB-4691-4A17-816F-7A5330B8216A%7d%7c%7b271DE3B1-089F-4977-95EC-B5E51446FC01%7d%7c%7b1B189E02-FFC9-4ADC-84E5-D2AB5F6EC0FB%7d"
-          s:ph="/headless-main/container-1" />
-        <r
-          uid="{4AC12E91-8DB0-43A9-9D01-721A0F38AFD8}"
-          p:after="r[@uid='{81CFB8D1-39AC-48AC-B641-FF524723E176}']"
-          s:ds="local:/Data/PromoLeft"
-          s:id="{2492BAC4-DA07-4C86-87F0-9873D40E2276}"
-          s:par="?Styles=%7bB7AFDB66-B600-489D-81BF-810E4FD3B8F8%7d&amp;FieldNames=%7b57639E19-67B8-4ECF-9D73-F8F45422AD1D%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d%7c%7b81225C08-5783-4BED-A86A-AB2B87198885%7d%7c%7b41E4B2ED-E813-46F9-8455-C26C88E78D47%7d%7c%7b1D84575C-B71C-40B2-BE7E-65503BCD666E%7d"
-          s:ph="/headless-main/container-1" />
-        <r
-          uid="{16D3AA26-2EDA-40AB-A3ED-6A210B2A7A5A}"
-          p:after="*[1=2]"
-          s:ds="local:/Data/PromoRight"
-          s:id="{2492BAC4-DA07-4C86-87F0-9873D40E2276}"
-          s:par="?Styles=%7bB7AFDB66-B600-489D-81BF-810E4FD3B8F8%7d&amp;FieldNames=%7b57639E19-67B8-4ECF-9D73-F8F45422AD1D%7d&amp;GridParameters=%7b7465D855-992E-4DC2-9855-A03250DFA74B%7d%7c%7b81225C08-5783-4BED-A86A-AB2B87198885%7d%7c%7b41E4B2ED-E813-46F9-8455-C26C88E78D47%7d%7c%7b1D84575C-B71C-40B2-BE7E-65503BCD666E%7d"
-          s:ph="/headless-main/container-1" />
+          uid="{99092376-2FBD-4BBA-A468-654359E9DD64}"
+          p:after="r[@uid='{79C2EBFE-28A4-4228-ACAB-F55BFCB7DA3E}']"
+          s:ds="{3C7F0098-13A8-4AD0-818A-55C78AD928F6}"
+          s:id="{4956263D-1195-4D6E-931B-800EA625FF6F}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D"
+          s:ph="headless-main" />
       </d>
     </r>
 - ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
   Hint: __Originator
   Value: "{F558BEC9-C602-4D7A-B9A1-D0411C946EA4}"
 Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "e1921f1a-f606-42d7-8b79-75c381a533c6"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: الرئيسية
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175403Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: الرئيسية
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "96b9ebf8-36bb-492d-974c-ecae21b6fc6d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: فالكون إير · حلّق في الخليج وما بعده
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: الرئيسية
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184814Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: احجز رحلات مباشرة من الرياض وجدة إلى 10 وجهات في الخليج والمشرق وشمال أفريقيا.
 - Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "1430d370-051e-4740-ab56-5c692317f070"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Home
   Versions:
   - Version: 1
     Fields:
@@ -92,14 +139,20 @@ Languages:
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "4e4da38e-06c7-4419-892e-32071345246f"
+      Value: "4942e69b-d51e-40ff-9a52-af1e4f191741"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Falcon Air · Fly the Gulf and beyond
     - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
       Hint: Title
       Value: Home
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T144817Z
+      Value: 20261210T184245Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: Book direct flights from Riyadh and Jeddah to 10 destinations across the Gulf, the Levant and North Africa.
