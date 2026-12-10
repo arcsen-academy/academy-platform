@@ -22,7 +22,7 @@ const PromoContent = (props: PromoContentProps): JSX.Element => {
     >
       <div className="component-content">{children}</div>
     </article>
-  );
+  );6/88
 
   if (!fields) {
     return (
