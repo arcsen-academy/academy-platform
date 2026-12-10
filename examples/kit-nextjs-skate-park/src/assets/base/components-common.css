@@ -119,12 +119,12 @@
 
 .position-left,
 .position-left * {
-  text-align: left !important;
+  text-align: start !important;
 }
 
 .position-right,
 .position-right * {
-  text-align: right !important;
+  text-align: end !important;
 }
 
 .position-center,

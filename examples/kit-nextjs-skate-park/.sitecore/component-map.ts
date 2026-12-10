@@ -7,6 +7,9 @@ import { Form } from '@sitecore-content-sdk/nextjs';
 
 // end of built-in import section
 import * as OfferCard from 'src/components/OfferCard';
+import * as HtmlLocale from 'src/components/HtmlLocale';
+import * as Hero from 'src/components/Hero';
+import * as Faq from 'src/components/Faq';
 import * as Title from 'src/components/title/Title';
 import * as StructuredData from 'src/components/structured-data/StructuredData';
 import * as RowSplitter from 'src/components/row-splitter/RowSplitter';
@@ -26,6 +29,9 @@ export const componentMap = new Map<string, NextjsContentSdkComponent>([
   ['FEaaSWrapper', FEaaSServerWrapper],
   ['Form', { ...Form, componentType: 'client' }],
   ['OfferCard', { ...OfferCard }],
+  ['HtmlLocale', { ...HtmlLocale, componentType: 'client' }],
+  ['Hero', { ...Hero }],
+  ['Faq', { ...Faq }],
   ['Title', { ...Title }],
   ['StructuredData', { ...StructuredData }],
   ['RowSplitter', { ...RowSplitter }],

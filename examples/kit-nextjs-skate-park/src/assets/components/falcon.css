@@ -1,0 +1,88 @@
+/* Falcon Air components (Offer Card, FAQ). Logical properties only, so the same CSS works for /en (LTR) and /ar-EG (RTL). */
+.offer-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+  padding-block: 1rem;
+  padding-inline: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  text-align: start;
+}
+.offer-card img {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 0.25rem;
+}
+.offer-card .badge {
+  position: absolute;
+  inset-block-start: 1rem;
+  inset-inline-end: 1rem;
+  padding-block: 0.25rem;
+  padding-inline: 0.5rem;
+  border-radius: 999px;
+  background: #b91c1c;
+  color: #fff;
+  font-weight: 700;
+}
+.offer-card .price strong {
+  margin-inline-start: 0.25rem;
+}
+.offer-card--compact {
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.faq {
+  margin-block: 2rem;
+  text-align: start;
+}
+.faq details {
+  border-block-end: 1px solid #e5e7eb;
+  padding-block: 0.75rem;
+}
+.faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.faq details > div {
+  padding-inline-start: 1rem;
+  margin-block-start: 0.5rem;
+}
+.falcon-hero {
+  position: relative;
+  overflow: hidden;
+  min-block-size: 280px;
+  display: flex;
+  align-items: flex-end;
+  padding-block: 3rem;
+  padding-inline: 2rem;
+  margin-block-end: 2rem;
+  background: #f3f4f6;
+  text-align: start;
+}
+.falcon-hero--dark {
+  background: #0f172a;
+  color: #fff;
+}
+.falcon-hero__image {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
+.falcon-hero__content {
+  position: relative;
+  max-inline-size: 48rem;
+}
+.falcon-hero__content h1 {
+  font-size: 2.5rem;
+  margin-block-end: 0.5rem;
+}
+.falcon-hero--dark h1,
+.falcon-hero--dark p {
+  color: #fff;
+}

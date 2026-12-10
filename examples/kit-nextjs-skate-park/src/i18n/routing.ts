@@ -3,7 +3,8 @@ import sitecoreConfig from 'sitecore.config';
 
 export const routing = defineRouting({
   // A list of all locales that are supported
-  locales: [sitecoreConfig.defaultLanguage],
+  // Falcon Air: English (default) and Arabic (Egypt), the two languages of falcon-halakhalil.
+  locales: [sitecoreConfig.defaultLanguage, 'ar-EG'],
 
   // Used when no locale matches
   defaultLocale: sitecoreConfig.defaultLanguage,
