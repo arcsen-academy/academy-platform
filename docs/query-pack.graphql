@@ -1,0 +1,111 @@
+# 1. ITEM: one destination (AlUla) with only the fields I need, plus its image and Arabic alt text
+query GetDestination {
+  item(path: "/sitecore/content/mohamedhosny/falcon-mohamedhosny/Data/Destinations/AlUla", language: "en") {
+    name
+    summary: field(name: "Summary") { value }
+    image: field(name: "Hero Image") { jsonValue }
+  }
+}
+
+# 2. CHILDREN, first page: all destinations, 3 per page, with paging info
+query GetDestinationsFirstPage {
+  item(path: "/sitecore/content/mohamedhosny/falcon-mohamedhosny/Data/Destinations", language: "en") {
+    children(first: 3) {
+      total
+      pageInfo { hasNext endCursor }
+      results { name path }
+    }
+  }
+}
+
+# 3. CHILDREN, next page: pass the endCursor from query 2 as "after" to get the next 3
+# Replace the cursor with the endCursor your query 2 returned.
+query GetDestinationsNextPage {
+  item(path: "/sitecore/content/mohamedhosny/falcon-mohamedhosny/Data/Destinations", language: "en") {
+    children(
+      first: 3
+      after: "eyJzZWFyY2hBZnRlciI6WzEwMCwiL3NpdGVjb3JlL2NvbnRlbnQvbW9oYW1lZGhvc255L2ZhbGNvbi1tb2hhbWVkaG9zbnkvZGF0YS9kZXN0aW5hdGlvbnMvYW1tYW4iLCJGQjI2M0YwNzlFMjI0OTE4QUI5OTAzQzMxQkRBMjcyNCJdLCJjb3VudCI6M30="
+    ) {
+      total
+      pageInfo { hasNext endCursor }
+      results { name path }
+    }
+  }
+}
+
+# 4. SEARCH BY TEMPLATE: only Offers, only in Arabic (template ID is lower case, no braces or dashes)
+query SearchArabicOffers {
+  search(
+    where: {
+      AND: [
+        { name: "_templates", value: "d435b44337ed41f5a0a8d751d1ae0b31", operator: CONTAINS }
+        { name: "_language", value: "ar-EG" }
+      ]
+    }
+    first: 10
+  ) {
+    total
+    results { name path }
+  }
+}
+
+# 5. LAYOUT IN ARABIC: the AlUla page exactly as the head receives it in Arabic
+query GetArabicAlUlaLayout {
+  layout(site: "falcon-mohamedhosny", routePath: "/destinations/alula", language: "ar") {
+    item { rendered }
+  }
+}
+
+# 6. ROUTES: every page route of the site (used for sitemaps and static generation)
+query GetSiteRoutes {
+  site {
+    siteInfo(site: "falcon-mohamedhosny") {
+      routes(language: "en", first: 20) {
+        total
+        results { routePath }
+      }
+    }
+  }
+}
+
+# 7. REDIRECTS: the redirect map from Session 5 (/alula-tours -> /destinations/alula)
+# Returned an empty list until the Redirect Map is published; rerun after publishing it.
+query GetSiteRedirects {
+  site {
+    siteInfo(site: "falcon-mohamedhosny") {
+      redirects { pattern target redirectType }
+    }
+  }
+}
+
+# 8. PREVIEW vs DELIVERY: same query on both IDEs, after changing an offer but NOT approving or publishing it
+# Preview returned:  "data": {
+    "item": {
+      "name": "Discover Luxor New",
+      "title": {
+        "value": "Discover Luxor New"
+      },
+      "discount": null
+    }
+  }
+}
+# Delivery returned: {
+  "data": {
+    "item": {
+      "name": "Discover Luxor",
+      "title": {
+        "value": "Discover Luxor"
+      },
+      "discount": null
+    }
+  }
+}
+# Why: Preview reads saved content, including drafts. Delivery reads only published content in the
+# final workflow state (Approved), so the unapproved change is not there.
+query GetOfferForPreviewVsDelivery {
+  item(path: "/sitecore/content/mohamedhosny/falcon-mohamedhosny/Data/Offers/Discover Luxor", language: "en") {
+    name
+    title: field(name: "Title") { value }
+    discount: field(name: "Discount %") { value }
+  }
+}

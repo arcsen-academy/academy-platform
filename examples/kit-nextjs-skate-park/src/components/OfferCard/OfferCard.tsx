@@ -1,4 +1,5 @@
 import { Text, NextImage, Field, ImageField } from '@sitecore-content-sdk/nextjs';
+import { useTranslations } from 'next-intl';
 
 type OfferCardProps = {
   params: { [key: string]: string };
@@ -6,6 +7,8 @@ type OfferCardProps = {
 };
 
 export const Default = ({ params, fields }: OfferCardProps) => {
+  const t = useTranslations();
+
   if (!fields) return null;
   const badge = params?.ShowDiscountBadge === '1';
   return (
@@ -13,17 +16,23 @@ export const Default = ({ params, fields }: OfferCardProps) => {
       <NextImage field={fields.Image} width={400} height={240} />
       {badge && <span className="badge">-20%</span>}
       <Text tag="h3" field={fields.Title} />
-      <Text tag="p" field={fields.Price} />
+      <span>
+        {t('FromPrice')} <Text tag="span" field={fields.Price} />
+      </span>
     </article>
   );
 };
 
 export const Compact = ({ fields }: OfferCardProps) => {
+  const t = useTranslations();
+
   if (!fields) return null;
   return (
     <article className="offer-card offer-card--compact">
       <Text tag="strong" field={fields.Title} />
-      <Text tag="span" field={fields.Price} />
+      <span>
+        {t('FromPrice')} <Text tag="span" field={fields.Price} />
+      </span>
     </article>
   );
 };
