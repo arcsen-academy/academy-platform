@@ -1,0 +1,136 @@
+# Query pack · falcon-abdelrahmanhany · Experience Edge
+# Run each operation in the Delivery GraphQL IDE after publishing.
+# Auth goes in the IDE's HTTP HEADERS tab, never in this file.
+# Arabic on this site is "ar-EG", not "ar".
+
+# ============================================================
+# Query pack · falcon-abdelrahmanhany · Experience Edge
+# Run each operation in the Delivery GraphQL IDE after publishing.
+# Auth goes in the IDE's HTTP HEADERS tab, never in this file.
+# Arabic on this site is "ar-EG", not "ar".
+# ============================================================
+
+# 1 · Item: one destination with only the fields a card needs (swap "en" for "ar-EG")
+query ItemAlUlaEn {
+  item(path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/AlUla", language: "en") {
+    id
+    name
+    summary: field(name: "Summary") { value }
+    price: field(name: "From Price") { value }
+  }
+}
+
+# 2 · Children: every destination under Data/Destinations, with total and paging info
+query DestinationsAll {
+  item(path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations", language: "en") {
+    children(first: 20) {
+      total
+      pageInfo { hasNext endCursor }
+      results {
+        name
+        path
+        price: field(name: "From Price") { value }
+      }
+    }
+  }
+}
+
+# 2b · Paging, page 1: the first 3 destinations; copy pageInfo.endCursor for page 2
+query DestinationsPage1 {
+  item(path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations", language: "en") {
+    children(first: 3) {
+      total
+      pageInfo { hasNext endCursor }
+      results { name }
+    }
+  }
+}
+
+# 2c · Paging, page 2: the next 3 destinations after page 1 (replace the cursor with a fresh one from 2b)
+query DestinationsPage2 {
+  item(path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations", language: "en") {
+    children(first: 3, after: "PASTE-ENDCURSOR-HERE") {
+      total
+      pageInfo { hasNext endCursor }
+      results { name }
+    }
+  }
+}
+
+# 3 · Search by template: every Destination item in English, wherever it lives
+query SearchDestinationsEn {
+  search(
+    where: {
+      AND: [
+        { name: "_templates", value: "b1f525e0348d4b5c91ce57127e4628bf", operator: CONTAINS }
+        { name: "_language", value: "en" }
+      ]
+    }
+    first: 20
+  ) {
+    total
+    results { name path }
+  }
+}
+
+# 3b · Search: only Offer items, only their Arabic (ar-EG) versions · returned 4 offers
+query SearchOffersAr {
+  search(
+    where: {
+      AND: [
+        { name: "_templates", value: "b1f525e0348d4b5c91ce57127e4628bf", operator: CONTAINS }
+        { name: "_language", value: "ar-EG" }
+      ]
+    }
+    first: 10
+  ) {
+    total
+    results {
+      name
+      path
+      language { name }
+      title: field(name: "Title") { value }
+    }
+  }
+}
+
+# 4 · Layout in Arabic: the AlUla page exactly as the head receives it (placeholders → components)
+query LayoutAlUlaAr {
+  layout(site: "falcon-abdelrahmanhany", routePath: "/destinations/alula", language: "ar-EG") {
+    item { rendered }
+  }
+}
+
+# 5 · Routes: every published page path of the site (sitemap, static generation)
+query RoutesEn {
+  site {
+    siteInfo(site: "falcon-abdelrahmanhany") {
+      routes(language: "en", first: 50) {
+        total
+        results { routePath }
+      }
+    }
+  }
+}
+
+# 6 · Redirects: the redirect map the head's middleware applies (e.g. /alula-tours)
+query Redirects {
+  site {
+    siteInfo(site: "falcon-abdelrahmanhany") {
+      redirects { pattern target redirectType }
+    }
+  }
+}
+
+# 7 · Preview vs Delivery: an offer changed and saved, but not approved or published
+query OfferPreviewVsDelivery {
+  item(path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Offers/Winter in AlUla", language: "en") {
+    name
+    title: field(name: "Title") { value }
+    discount: field(name: "Discount Percent") { value }
+  }
+}
+# Preview IDE returned:  title "Winter in AlUla TEST" (the saved Draft version)
+# Delivery IDE returned: title "Winter in AlUla" (the last published version)
+# Why: Preview reads saved content on the CM, drafts included. Delivery reads
+#   Experience Edge, which only changes when an Approved version is published.
