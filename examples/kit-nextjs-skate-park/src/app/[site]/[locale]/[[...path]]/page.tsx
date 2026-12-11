@@ -1,3 +1,4 @@
+import HtmlLangDir from 'src/components/content-sdk/HtmlLangDir';
 import { isDesignLibraryPreviewData } from "@sitecore-content-sdk/nextjs/editing";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -60,6 +61,7 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <NextIntlClientProvider>
+      <HtmlLangDir locale={locale} />
       <Providers page={page} componentProps={componentProps}>
         <Layout page={page} baseUrl={baseUrl || undefined} />
       </Providers>
