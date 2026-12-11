@@ -23,6 +23,41 @@ SharedFields:
   Hint: Valid From
   Value: 20261210T000000Z
 Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "099c0995-700b-4f18-a01c-53fd73003ada"
+      Hint: Terms
+      Value: |
+        <p dir="rtl">وفّر 20% على أسعار تذاكر الذهاب والعودة على الدرجة السياحية إلى الرياض (RUH) عند الحجز حتى 28 فبراير 2027 للسفر حتى 31 مارس 2027. تشمل 23 كجم من الأمتعة المسجّلة. المقاعد محدودة وقد تُطبَّق فترات حظر. يُسمح بالتعديل مقابل رسوم مع دفع فرق السعر.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261211T005053Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ad1cc00e-ea9d-49d9-8e3b-c7b711b40ae5"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261211T005136Z
+    - ID: "f3d249b8-51c9-4ad8-a53b-0befbd95a4bd"
+      Hint: Title
+      Value: استراحة موسم الرياض
 - Language: en
   Versions:
   - Version: 1
