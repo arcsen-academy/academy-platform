@@ -1,0 +1,151 @@
+﻿---
+ID: "93f6c8f9-1cb7-4213-8fd4-77ce20325616"
+Parent: "52b9e60a-5693-418b-8698-03bea7140523"
+Template: "6a03c549-701d-4a6d-9f64-02fbb141275c"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/offers"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{4C589D75-B6B2-4F48-B7B3-C88C52F864B1}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "57242cdc-7909-4643-bd74-57caf46f1912"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{3A6A0DD4-14DA-4983-981D-718821BBC3E2}"
+          p:before="*"
+          s:ds="{3000309A-A12F-4279-8905-226ACAB63945}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
+          s:ph="headless-main" />
+        <r
+          uid="{FBFDB0AC-BE62-4C27-B316-2745FBD068E7}"
+          p:after="r[@uid='{3A6A0DD4-14DA-4983-981D-718821BBC3E2}']"
+          s:ds="{A618EC7C-3CC3-4E51-A62F-2D0AB965CB23}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
+          s:ph="headless-main" />
+        <r
+          uid="{05282451-610B-4078-97AB-7333A518E81F}"
+          p:after="r[@uid='{FBFDB0AC-BE62-4C27-B316-2745FBD068E7}']"
+          s:ds="{90B71FFF-1AA0-4382-96B0-46E0341FBFD1}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
+          s:ph="headless-main" />
+        <r
+          uid="{3904B686-2E97-4031-94A6-B452E23C27DA}"
+          p:after="r[@uid='{05282451-610B-4078-97AB-7333A518E81F}']"
+          s:ds="{DA3DC999-C78F-41CA-BEC4-F68BEAAA7D98}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
+          s:ph="headless-main" />
+        <r
+          uid="{C476F7F2-8B1E-4759-8CD6-65E036C2259A}"
+          p:after="r[@uid='{3904B686-2E97-4031-94A6-B452E23C27DA}']"
+          s:ds="{888C9B25-346F-412A-B248-2EC9CEFF462F}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
+          s:ph="headless-main" />
+      </d>
+    </r>
+Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "2e0cf83a-efae-494e-9764-8ea3eb06b58f"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: العروض
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T174614Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: العروض
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "89f7e00f-79d3-4540-b3cc-9cd0499527ee"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: عروض الطيران · فالكون إير
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: العروض
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T185153Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: أسعار لفترة محدودة على رحلات فالكون إير إلى العلا وجدة والرياض والقاهرة. احجز مبكراً.
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "9416f367-ddd9-4947-9f3b-613d16ee36ea"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Offers
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175413Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Offers
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "3381344b-729e-48ca-abc5-69efba17a564"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Flight offers · Falcon Air
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: Offers
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184247Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: "Limited-time fares on Falcon Air routes to AlUla, Jeddah, Riyadh and Cairo. Book early."

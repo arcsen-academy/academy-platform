@@ -1,0 +1,158 @@
+﻿---
+ID: "52b9e60a-5693-418b-8698-03bea7140523"
+Parent: "49fe39ad-6f92-448d-a227-042759ee23b8"
+Template: "8ab6628a-5b96-414f-9410-0f8c11335f5c"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home"
+BranchID: "45cf9f42-b3ac-4412-aab9-f8441c7e448e"
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: |
+    {519ABAC4-291F-4AFB-8131-1027FF64D3C5}
+    {5CA47167-FF75-4C8E-9B1B-A06C993FD18C}
+    {6A03C549-701D-4A6D-9F64-02FBB141275C}
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{D833EC9F-435A-46EF-91A7-E34130F3D963}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "e354cfaa-6a8a-432b-bd81-b70b9a0e5060"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{6B6BCF69-2FBB-4936-8D27-9D064085FB94}"
+          p:before="*"
+          s:ds="{EFD10C7F-B2FF-41C2-840B-739A26215CFF}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
+          s:ph="headless-main" />
+        <r
+          uid="{F91B6F07-6A78-4F40-B824-BC7D9436ABDE}"
+          p:after="r[@uid='{6B6BCF69-2FBB-4936-8D27-9D064085FB94}']"
+          s:ds="{A618EC7C-3CC3-4E51-A62F-2D0AB965CB23}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
+          s:ph="headless-main" />
+        <r
+          uid="{79C2EBFE-28A4-4228-ACAB-F55BFCB7DA3E}"
+          p:after="r[@uid='{F91B6F07-6A78-4F40-B824-BC7D9436ABDE}']"
+          s:ds="{90B71FFF-1AA0-4382-96B0-46E0341FBFD1}"
+          s:id="{CD931365-5DA3-43E8-B5A3-50DA5336C7D5}"
+          s:par="ShowDiscountBadge=1&amp;CSSStyles&amp;FieldNames=%7B93E47D40-7FCC-461A-A013-9F740FB27D9F%7D"
+          s:ph="headless-main" />
+        <r
+          uid="{99092376-2FBD-4BBA-A468-654359E9DD64}"
+          p:after="r[@uid='{79C2EBFE-28A4-4228-ACAB-F55BFCB7DA3E}']"
+          s:ds="{3C7F0098-13A8-4AD0-818A-55C78AD928F6}"
+          s:id="{4956263D-1195-4D6E-931B-800EA625FF6F}"
+          s:par="GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D"
+          s:ph="headless-main" />
+      </d>
+    </r>
+- ID: "f6d8a61c-2f84-4401-bd24-52d2068172bc"
+  Hint: __Originator
+  Value: "{F558BEC9-C602-4D7A-B9A1-D0411C946EA4}"
+Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "e1921f1a-f606-42d7-8b79-75c381a533c6"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: الرئيسية
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175403Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: الرئيسية
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "96b9ebf8-36bb-492d-974c-ecae21b6fc6d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: فالكون إير · حلّق في الخليج وما بعده
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: الرئيسية
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184814Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: احجز رحلات مباشرة من الرياض وجدة إلى 10 وجهات في الخليج والمشرق وشمال أفريقيا.
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "1430d370-051e-4740-ab56-5c692317f070"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Home
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T150851Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Home
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4942e69b-d51e-40ff-9a52-af1e4f191741"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Falcon Air · Fly the Gulf and beyond
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: Home
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184245Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: Book direct flights from Riyadh and Jeddah to 10 destinations across the Gulf, the Levant and North Africa.

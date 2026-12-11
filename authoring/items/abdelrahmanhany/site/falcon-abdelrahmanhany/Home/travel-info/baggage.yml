@@ -1,0 +1,130 @@
+﻿---
+ID: "d2f0fa1a-9044-4fc2-a6eb-1a06be74e2f4"
+Parent: "89cd0e98-3fa5-4341-b978-112ef50b6c8b"
+Template: "519abac4-291f-4afb-8131-1027ff64d3c5"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/travel-info/baggage"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "c7c26117-dbb1-42b2-ab5e-f7223845cca3"
+  Hint: __Thumbnail
+  Value: |
+    <image mediaid="{D19CF9AF-6AEC-4E27-9FE8-9A45F45646F8}" />
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "db1eb5ad-bd85-4875-9ec4-1c389e42eae2"
+- ID: "f1a1fe9e-a60c-4ddb-a3a0-bb5b29fe732e"
+  Hint: __Renderings
+  Value: |
+    <r xmlns:p="p" xmlns:s="s"
+      p:p="1">
+      <d
+        id="{FE5D7FDF-89C0-4D99-9AA3-B5FBD009C9F3}">
+        <r
+          uid="{9A43B176-59E0-4CF4-B5EE-B41AD10ADFC5}"
+          p:before="*"
+          s:ds="{AD3D77D5-7160-4F8E-AFA6-1C4113DAAFA0}"
+          s:id="{06C21A6B-46F5-405B-85FB-EB1B90D82388}"
+          s:par="Dark Background=1"
+          s:ph="headless-main" />
+        <r
+          uid="{EEF430BF-D5A3-4ABB-B949-6366BC66EDBF}"
+          p:after="r[@uid='{9A43B176-59E0-4CF4-B5EE-B41AD10ADFC5}']"
+          s:ds="{888CCEAA-195A-4D51-815E-B3A674194CEE}"
+          s:id="{9C6D53E3-FE57-4638-AF7B-6D68304C7A94}"
+          s:par="FieldNames=%7B444A40E9-A083-46CC-88F6-AE984B4D3880%7D&amp;Include in schema=0&amp;RenderingIdentifier&amp;Styles&amp;CSSStyles&amp;GridParameters=%7B7465D855-992E-4DC2-9855-A03250DFA74B%7D&amp;DynamicPlaceholderId=2"
+          s:ph="headless-main" />
+      </d>
+    </r>
+Languages:
+- Language: "ar-EG"
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "b55149e8-476d-471b-8d7a-1722eca49416"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: الأمتعة
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T174647Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: الأمتعة
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6eb45538-a921-43c7-aa62-16896cf0358d"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: الأمتعة المسموح بها · فالكون إير
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: الأمتعة
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T185222Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: وزن الأمتعة المسجّلة وحقائب اليد للدرجة السياحية ودرجة الأعمال، وكيفية إضافة حقائب إضافية.
+- Language: en
+  Fields:
+  - ID: "30e85e5d-e00a-4864-b358-7624d511deb4"
+    Hint: __Unversioned revision
+    Value: "cb08e569-130b-4678-863e-483381f4ba72"
+  - ID: "b5e02ad9-d56f-4c41-a065-a133db87bdeb"
+    Hint: __Display name
+    Value: Baggage
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T175415Z
+    - ID: "4e0720e9-9d50-4ddc-87cf-ecd65e8e94c8"
+      Hint: NavigationTitle
+      Value: Baggage
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "ac60d53b-241d-4e00-aa20-2117219c4774"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d0b55b53-228a-476c-a257-7f2e370625f2"
+      Hint: Meta Title
+      Value: Baggage allowance · Falcon Air
+    - ID: "d730a987-51d7-4f04-aef5-153da97ba422"
+      Hint: Title
+      Value: Baggage
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184248Z
+    - ID: "e1d4bd7d-ede5-451c-8650-cf2e1002a60f"
+      Hint: Meta Description
+      Value: Checked and cabin baggage allowance for Economy and Business, and how to add extra bags.

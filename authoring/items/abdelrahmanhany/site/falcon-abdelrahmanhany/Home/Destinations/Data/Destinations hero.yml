@@ -1,0 +1,87 @@
+﻿---
+ID: "4a9a8eb2-c32c-4e31-8497-6f7f300db949"
+Parent: "31c1c2ec-dfd2-4a44-aaa5-d08184203761"
+Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/destinations/Data/Destinations hero"
+SharedFields:
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "366cb462-4017-4b22-be06-f51f5a66ae3d"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T182137Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: إلى أين ستكون رحلتك القادمة؟
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "32a8ef9c-c8c7-4822-b003-af42100ea601"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{4E4E1AB7-0B87-4377-B40E-A7146094C395}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: "اختر مدينة وابدأ التخطيط: لكل وجهة نصائح وعروض وأفضل وقت للزيارة."
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184949Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T182137Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "7ee531a1-890d-44aa-a497-7bc2f103ed3b"
+      Hint: Heading
+      Value: "Where will you fly next?"
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a0f3fca0-4fad-460c-8719-edefaa003799"
+    - ID: "a68a0125-9992-4c7a-8af2-9829d4340d16"
+      Hint: Image
+      Value: |
+        <image mediaid="{4E4E1AB7-0B87-4377-B40E-A7146094C395}" />
+    - ID: "aaba0717-8d66-43cf-ba17-15d66e1f1207"
+      Hint: Text
+      Value: "Pick a city and start planning: every destination comes with tips, offers and the best time to go."
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T184943Z

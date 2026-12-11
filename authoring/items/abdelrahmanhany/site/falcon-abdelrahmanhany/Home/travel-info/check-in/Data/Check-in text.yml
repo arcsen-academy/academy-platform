@@ -1,0 +1,70 @@
+﻿---
+ID: "b64e813d-94eb-441c-8111-6f96805d00c1"
+Parent: "e37fbb14-c80f-4ab1-ba94-d93331f1c4d8"
+Template: "0a7aa373-5ed1-4e9b-9678-22d3c5faf6df"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Home/travel-info/check-in/Data/Check-in text"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T183632Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <h2>إنهاء إجراءات السفر بسهولة</h2>
+        <p>يبدأ إنهاء الإجراءات عبر الإنترنت قبل 24 ساعة من الإقلاع وينتهي قبل ساعتين.</p>
+        <p>تُفتح مكاتب المطار قبل 3 ساعات من الرحلات الدولية وتُغلق قبل 60 دقيقة من الإقلاع.</p>
+        <p>يرجى تجهيز جواز السفر ورقم الحجز.</p>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "49d0eb3c-d9aa-4afc-b73f-650531590cb2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T183632Z
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T183632Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "729034fc-24f3-40b7-8fa4-fb49d7de20dd"
+      Hint: Text
+      Value: |
+        <h2>Check-in made simple</h2>
+        <p>Online check-in opens 24 hours and closes 2 hours before departure.</p>
+        <p>Airport counters open 3 hours before international flights and close 60 minutes before departure.</p>
+        <p>Have your passport and booking reference ready.</p>
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0ed5191a-4380-4e33-ae8c-b9167c46a30b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T183632Z

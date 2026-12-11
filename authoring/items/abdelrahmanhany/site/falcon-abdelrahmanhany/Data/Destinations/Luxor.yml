@@ -1,0 +1,61 @@
+﻿---
+ID: "7a11c3e7-3f11-4b11-a944-68ec82e6c6dd"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Luxor"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 1100
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{940591A0-1321-46D1-AA21-D58352C6AF6A}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{9110418F-B842-47B9-BE81-EDA280C23BE3}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7ceabc69-cf73-4278-a3e6-84e7bf2d1337"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: "An open-air museum on the Nile, home to Karnak Temple and the Valley of the Kings."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261125T134844Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{AA43F4D3-0030-41E8-B93A-92CE6FD8BBF7}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "87855f68-5918-4bd9-9d91-b46e9c8f4828"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163752Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Luxor</strong> is a city in southern Egypt on the banks of the <strong>Nile</strong>, built on the site of ancient <strong>Thebes</strong>, the capital of Egypt during the height of the pharaohs. It holds so many temples and tombs that it is often called the world's greatest open-air museum.</p>
+        
+        <p>The Nile divides Luxor in two. The east bank, the "city of the living", is home to its great temples. The west bank, the "city of the dead", holds the royal tombs carved deep into the desert hills.</p>
+        
+        <ul>
+          <li><strong>Karnak Temple:</strong> a huge temple complex with a forest of giant carved columns</li>
+          <li><strong>Luxor Temple:</strong> in the heart of the city and beautifully lit up at night</li>
+          <li><strong>Valley of the Kings:</strong> the rock-cut tombs of the pharaohs, including Tutankhamun</li>
+          <li><strong>Hot-air balloon ride:</strong> sunrise views over the temples, the Nile and the West Bank</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>October to April</strong>, when the days are warm but not too hot. Flights land at Luxor International Airport (LXR), a short drive east of the city.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Luxor

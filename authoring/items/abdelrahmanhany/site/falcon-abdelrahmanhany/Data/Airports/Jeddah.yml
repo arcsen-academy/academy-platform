@@ -1,0 +1,39 @@
+﻿---
+ID: "2b7e0cdf-0cd0-4ef5-9ba2-b270f32a2043"
+Parent: "31da6287-d720-49aa-8514-a3ffacd0d565"
+Template: "744963ac-286f-4f09-a02f-02d73bd75de6"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Airports/Jeddah"
+SharedFields:
+- ID: "7fc47750-a6ee-4b66-a78e-13f2b1c7201b"
+  Hint: Code
+  Value: JED
+- ID: "a7aad612-c8d7-41fd-8cf6-16df1ba8d0ac"
+  Hint: Region
+  Value: "{BEB9BE31-256C-4B28-8380-E765692FA2AD}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "39abb2c5-080f-45f4-ac55-8958d561e521"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "01e6c918-5eab-4ded-94ef-b62efa75f9d8"
+      Hint: City
+      Value: Jeddah
+    - ID: "0db00d42-d909-4b22-8a25-773e608313e3"
+      Hint: Name
+      Value: King Abdulaziz International Airport
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261130T162217Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b6a6defc-df6c-4125-90a6-01bbc333a1c4"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T162237Z

@@ -1,0 +1,30 @@
+﻿---
+ID: "5af5612d-88c6-471b-96dc-a38d02c370f1"
+Parent: "5ca47167-ff75-4c8e-9b1b-a06c993fd18c"
+Template: "5ca47167-ff75-4c8e-9b1b-a06c993fd18c"
+Path: /sitecore/templates/Project/abdelrahmanhany/Destinations Landing/__Standard Values
+SharedFields:
+- ID: "1172f251-dad4-4efb-a329-0c63500e4f1e"
+  Hint: __Masters
+  Value: "{6100E219-994F-45A5-8856-FA177B2DF877}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "4c978ee8-0994-45a0-96ce-d6444c73a012"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T143254Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "7c9ee64a-e2a5-47c4-bf4d-acb023edce28"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T144041Z

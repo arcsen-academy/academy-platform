@@ -1,0 +1,113 @@
+﻿---
+ID: "7ea523fd-11e6-4283-8907-7d8bc762d580"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Cairo"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 980
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{940591A0-1321-46D1-AA21-D58352C6AF6A}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{DE2B180E-C9F6-413C-BAF0-CEE828792BB6}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "71544b29-ad8e-4c4f-88e1-4300198427ce"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: أهرامات الجيزة ونهر النيل وألف عام من القاهرة الإسلامية.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T204248Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{438B12ED-470D-4391-ABD1-68C2220C4F1E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a96d1da0-ca74-4e12-b1d5-ed8d5de2d803"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261127T003245Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <div dir="rtl">
+        <p><strong>القاهرة</strong> عاصمة مصر وأكبر مدينة في العالم العربي، تمتد على ضفاف <strong>نهر النيل</strong>. إنها مدينة التناقضات، حيث تقف أهرامات عمرها 4,500 عام على أطراف عاصمة حديثة نابضة بالحياة.</p>
+        
+        <p>تختصر القاهرة آلاف السنين من التاريخ في رحلة واحدة. يمكنك مشاهدة عجائب مصر القديمة، والتجول في شوارع القاهرة الإسلامية، ثم إنهاء يومك برحلة في فلوكة على النيل.</p>
+        
+        <ul>
+          <li><strong>أهرامات الجيزة:</strong> الهرم الأكبر وأبو الهول، آخر عجائب الدنيا السبع القديمة الباقية</li>
+          <li><strong>المتحف المصري الكبير:</strong> متحف ضخم جديد بالقرب من الأهرامات، يضم كنوز توت عنخ آمون</li>
+          <li><strong>القاهرة التاريخية:</strong> شارع المعز وخان الخليلي ومساجد عمرها قرون</li>
+          <li><strong>القاهرة القبطية:</strong> الكنيسة المعلقة وبعض أقدم المواقع المسيحية في مصر</li>
+        </ul>
+        
+        <p>أفضل وقت للزيارة من <strong>أكتوبر إلى أبريل</strong>، حين يكون الطقس معتدلاً ومناسباً للتجول. تهبط الرحلات في مطار القاهرة الدولي (CAI)، على بُعد نحو 20 كم شمال شرق وسط المدينة.</p>
+        </div>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: القاهرة
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: Pyramids of Giza, the Nile and a thousand years of Islamic Cairo.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261124T202552Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{438B12ED-470D-4391-ABD1-68C2220C4F1E}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "70b8231c-9099-4977-86be-94a13aae65b6"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163701Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Cairo</strong> is the capital of Egypt and the largest city in the Arab world, spread along the banks of the <strong>Nile</strong>. It's a city of contrasts, where 4,500-year-old pyramids stand at the edge of a busy, modern metropolis.</p>
+        
+        <p>Cairo covers thousands of years of history in one trip. You can see the wonders of ancient Egypt, walk through medieval Islamic streets, and end the day with a felucca ride on the Nile.</p>
+        
+        <ul>
+          <li><strong>Pyramids of Giza:</strong> the Great Pyramid and the Sphinx, the last surviving wonder of the ancient world</li>
+          <li><strong>Grand Egyptian Museum:</strong> a huge new museum near the pyramids, home to the treasures of Tutankhamun</li>
+          <li><strong>Historic Cairo:</strong> Al-Muizz Street, Khan el-Khalili bazaar and centuries-old mosques</li>
+          <li><strong>Coptic Cairo:</strong> the Hanging Church and some of the oldest Christian sites in Egypt</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>October to April</strong>, when the weather is mild and pleasant for sightseeing. Flights land at Cairo International Airport (CAI), about 20 km north-east of the city centre.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Cairo
