@@ -9,7 +9,7 @@ SharedFields:
   Value: "headless-main"
 - ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
   Hint: __Shared revision
-  Value: "203bba71-2ff2-4320-a80d-7ecbe7d1fb2b"
+  Value: "9c5c20e9-1a23-4e80-8c85-1d7235a895a6"
 - ID: "e391b526-d0c5-439d-803e-17512eae6222"
   Hint: Allowed Controls
   Value: |
@@ -18,6 +18,7 @@ SharedFields:
     {06C21A6B-46F5-405B-85FB-EB1B90D82388}
     {CD931365-5DA3-43E8-B5A3-50DA5336C7D5}
     {441C6F08-4343-4A1D-8623-294D9F8E7BBB}
+    {62DD1639-9F28-4040-8738-C886480B2127}
 Languages:
 - Language: en
   Versions:
@@ -36,11 +37,11 @@ Languages:
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
       Hint: __Revision
-      Value: "f78d1dc5-8fc2-48ac-9dcd-b60f810e8a7d"
+      Value: "f1239dd3-8140-47dc-81dc-099d59dbc4df"
     - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
       Hint: __Updated by
       Value: |
         sitecore\abd.hanyomar3599@gmail.com
     - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
       Hint: __Updated
-      Value: 20261210T220625Z
+      Value: 20261211T000543Z
