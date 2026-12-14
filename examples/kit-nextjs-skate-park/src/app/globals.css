@@ -1,1 +1,9 @@
 @import '../assets/main.css';
+
+/* Falcon Air Footer - White Text */
+#footer .component.rich-text,
+#footer .component.rich-text p,
+#footer .component.rich-text span,
+#footer .component.rich-text a {
+  color: #ffffff !important;
+}

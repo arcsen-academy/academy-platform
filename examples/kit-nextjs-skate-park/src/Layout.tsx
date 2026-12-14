@@ -43,18 +43,18 @@ const Layout = ({ page, baseUrl: baseUrlProp }: LayoutProps): JSX.Element => {
   const mainClassPageEditing = mode.isEditing ? "editing-mode" : "prod-mode";
   // Use request-derived baseUrl when provided so JSON-LD URLs match actual port/host
   const baseUrl = baseUrlProp ?? getBaseUrl();
-  const websiteSchema = generateWebSiteSchema(
-    "Skate Park",
-    baseUrl,
-    "Skate Park demo site showcasing component examples"
-  );
-  const organizationSchema = generateOrganizationSchema(
-    "Skate Park",
-    baseUrl,
-    undefined,
-    "Skate Park demo site showcasing component examples"
-  );
+const websiteSchema = generateWebSiteSchema(
+  "Falcon Air",
+  baseUrl,
+  "Explore destinations and flight offers with Falcon Air."
+);
 
+const organizationSchema = generateOrganizationSchema(
+  "Falcon Air",
+  baseUrl,
+  undefined,
+  "Falcon Air travel and destination information."
+);
   return (
     <>
       <Scripts />
