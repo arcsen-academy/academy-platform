@@ -1,0 +1,55 @@
+# Falcon Air - GraphQL Query Pack
+
+# 1. Fetch a page item and its fields by path and language
+query GetPageByPath($path: String!, $language: String!) {
+  item(path: $path, language: $language) {
+    id
+    name
+    path
+    displayName
+    fields {
+      name
+      value
+    }
+  }
+}
+
+# 2. Fetch child items (such as Destination pages or shared data items)
+query GetChildItems($path: String!, $language: String!) {
+  item(path: $path, language: $language) {
+    id
+    name
+    children {
+      results {
+        id
+        name
+        path
+        displayName
+        fields {
+          name
+          value
+        }
+      }
+    }
+  }
+}
+
+# 3. Search items under a root path (useful for offers, destinations, or pages)
+query SearchItems($rootPath: String!, $language: String!, $first: Int = 20) {
+  search(
+    where: {
+      AND: [
+        { name: "_path", value: $rootPath, operator: CONTAINS }
+        { name: "_language", value: $language, operator: EQ }
+      ]
+    }
+    first: $first
+  ) {
+    results {
+      id
+      name
+      path
+      displayName
+    }
+  }
+}
