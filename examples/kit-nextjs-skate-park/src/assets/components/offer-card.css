@@ -1,0 +1,39 @@
+.offer-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  margin-block: 12px;
+  margin-inline: 0;
+  padding-block: 16px;
+  padding-inline: 16px;
+  text-align: start;
+  border: 1px solid #dcd6cd;
+  border-radius: 12px;
+}
+
+.offer-card img {
+  inline-size: 100%;
+  block-size: auto;
+  border-radius: 8px;
+}
+
+.offer-card__badge {
+  padding-block: 2px;
+  padding-inline: 8px;
+  border-radius: 999px;
+  background: #d9480f;
+  color: #fff;
+  font-weight: 700;
+}
+
+.offer-card--compact {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.offer-card__action {
+  font-weight: 700;
+}

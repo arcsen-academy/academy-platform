@@ -15,6 +15,11 @@ import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "src/lib/utils";
 
+// ISR: serve the cached page, regenerate it in the background
+// at most once every 3600 seconds after a request.
+// On-demand refresh comes from /api/revalidate (the webhook).
+export const revalidate = 3600;
+
 type PageProps = {
   params: Promise<{
     site: string;

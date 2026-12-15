@@ -1,9 +1,11 @@
 import { defineRouting } from 'next-intl/routing';
 import sitecoreConfig from 'sitecore.config';
 
+const locales = Array.from(new Set([sitecoreConfig.defaultLanguage, 'ar']));
+
 export const routing = defineRouting({
-  // A list of all locales that are supported
-  locales: [sitecoreConfig.defaultLanguage],
+  // English is the default. Arabic is the second site language from the assignment.
+  locales,
 
   // Used when no locale matches
   defaultLocale: sitecoreConfig.defaultLanguage,
