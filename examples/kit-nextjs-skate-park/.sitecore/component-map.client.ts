@@ -5,6 +5,7 @@ import { NextjsContentSdkComponent } from '@sitecore-content-sdk/nextjs';
 import { BYOCClientWrapper, FEaaSClientWrapper } from '@sitecore-content-sdk/nextjs';
 import { Form } from '@sitecore-content-sdk/nextjs';
 
+// end of built-in import section
 import * as OfferCard from 'src/components/OfferCard';
 import * as Faq from 'src/components/Faq';
 import * as Navigation from 'src/components/navigation/Navigation';
