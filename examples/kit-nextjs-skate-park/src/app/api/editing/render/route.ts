@@ -1,5 +1,4 @@
 import { createEditingRenderRouteHandlers } from "@sitecore-content-sdk/nextjs/route-handler";
-import { allowLocalhostFromPages } from "src/lib/editing-private-network";
 
 /**
  * API route to handler Sitecore Editor rendeing.
@@ -13,8 +12,4 @@ import { allowLocalhostFromPages } from "src/lib/editing-private-network";
  *  4. Return the rendered HTML for editing mode
  */
 
-const handlers = createEditingRenderRouteHandlers({});
-
-export const GET = allowLocalhostFromPages(handlers.GET);
-export const POST = allowLocalhostFromPages(handlers.POST);
-export const OPTIONS = allowLocalhostFromPages(handlers.OPTIONS);
+export const { GET, POST, OPTIONS } = createEditingRenderRouteHandlers({});

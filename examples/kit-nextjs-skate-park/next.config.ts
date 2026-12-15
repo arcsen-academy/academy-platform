@@ -2,15 +2,6 @@ import type { NextConfig } from 'next';
 import createNextIntlPlugin from 'next-intl/plugin';
 
 const nextConfig: NextConfig = {
-  // This app lives inside the academy-platform repo, which has its own lockfile.
-  // Pin the root to this folder so the dev server does not rebuild on every request.
-  turbopack: {
-    root: process.cwd(),
-  },
-
-  // Sitecore Pages loads this site from another site while you edit.
-  allowedDevOrigins: ['pages.sitecorecloud.io'],
-
   // Allow specifying a distinct distDir when concurrently running app in a container
   distDir: process.env.NEXTJS_DIST_DIR || '.next',
   
