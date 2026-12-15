@@ -1,0 +1,118 @@
+# Edge query pack: falcon-seiftamer (Sessions 5-6, Part 7)
+# Run in the GraphQL IDEs with the API key in the HTTP HEADERS panel (never in this file):
+#   Preview  (unpublished, master):  https://<cm-host>/sitecore/api/graph/edge/ide/
+#   Delivery (published, Live):      https://edge.sitecorecloud.io/api/graphql/ide
+# Every query below was run on Delivery after publishing and returned data without errors.
+
+# 1. item: read one item by path (shared Destination data item).
+query ItemByPath {
+  item(path: "/sitecore/content/seiftamer/falcon-seiftamer/Data/Destinations/AlUla", language: "en") {
+    id
+    name
+    path
+    nameField: field(name: "Name") { value }
+  }
+}
+
+# 2. children: list the children of the Destinations data folder, 3 per page (first page).
+#    Result: total 11, hasNext true, returns Abha, Alexandria, AlUla plus an endCursor.
+query DestinationsChildrenPage1 {
+  item(path: "/sitecore/content/seiftamer/falcon-seiftamer/Data/Destinations", language: "en") {
+    children(first: 3) {
+      total
+      pageInfo { hasNext endCursor }
+      results { name path }
+    }
+  }
+}
+
+# 2b. children, next page: same query with after = endCursor from page 1.
+#     Result: Amman, Cairo, Dammam; hasNext still true.
+query DestinationsChildrenPage2 {
+  item(path: "/sitecore/content/seiftamer/falcon-seiftamer/Data/Destinations", language: "en") {
+    children(
+      first: 3
+      after: "eyJzZWFyY2hBZnRlciI6WzEwMCwiL3NpdGVjb3JlL2NvbnRlbnQvc2VpZnRhbWVyL2ZhbGNvbi1zZWlmdGFtZXIvZGF0YS9kZXN0aW5hdGlvbnMvYWx1bGEiLCI3MDIyQkJCNUQxMjY0MjM0QUVCN0E5QkMzNTEyRTQzMiJdLCJjb3VudCI6M30="
+    ) {
+      total
+      pageInfo { hasNext endCursor }
+      results { name path }
+    }
+  }
+}
+
+# 3. search by template: only Offers, only in Arabic.
+#    Template ID of /sitecore/templates/Project/seiftamer/Offer, lower case, no braces or dashes.
+#    Result: 3 offers with their Arabic titles.
+query OffersInArabic {
+  search(
+    where: {
+      AND: [
+        { name: "_templates", value: "126c20712ddd42d5a0e750da846b1312", operator: CONTAINS }
+        { name: "_language", value: "ar-EG" }
+      ]
+    }
+    first: 10
+  ) {
+    total
+    results {
+      name
+      path
+      language { name }
+      title: field(name: "Title") { value }
+    }
+  }
+}
+
+# 4. layout in Arabic: the full layout JSON of a page (componentName, dataSource, fields, params).
+query LayoutAlUlaArabic {
+  layout(site: "falcon-seiftamer", routePath: "/destinations/alula", language: "ar-EG") {
+    item {
+      name
+      rendered
+    }
+  }
+}
+
+# 5. routes: every page route of the site (used for sitemaps and static generation). Result: total 15.
+query SiteRoutes {
+  site {
+    siteInfo(site: "falcon-seiftamer") {
+      routes(language: "en", first: 20) {
+        total
+        results {
+          routePath
+          route { name }
+        }
+      }
+    }
+  }
+}
+
+# 6. redirects: redirect map of the site. Result: [] (no redirects are configured yet; not an error).
+query SiteRedirects {
+  site {
+    siteInfo(site: "falcon-seiftamer") {
+      redirects {
+        pattern
+        target
+        redirectType
+        isQueryStringPreserved
+        locale
+      }
+    }
+  }
+}
+
+# 7. Preview vs Delivery: Cairo City Getaway was edited (new version 2, Title changed to
+#    "Cairo City Getaway - Winter fares"), saved but NOT approved and NOT published.
+#    Preview IDE  -> title "Cairo City Getaway - Winter fares": Preview reads the CM (master) database,
+#                    so it shows the newest version even while it is still in Draft.
+#    Delivery IDE -> title "Cairo City Getaway": Delivery only has what was published to Live;
+#                    the Draft version is not final, so it was never published there.
+query OfferPreviewVsDelivery {
+  item(path: "/sitecore/content/seiftamer/falcon-seiftamer/Data/Offers/Cairo City Getaway", language: "en") {
+    name
+    title: field(name: "Title") { value }
+  }
+}

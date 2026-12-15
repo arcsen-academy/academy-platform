@@ -1,0 +1,39 @@
+/* src/assets/components/falcon-tabs.css */
+/* Logical properties only (block, inline), so the tabs sit on the right in Arabic by themselves. */
+.falcon-tabs {
+  margin-block: 40px;
+  /* The page's main placeholder is a flex row (grid): take the whole row,
+     otherwise each tab set is squeezed into a column next to its neighbours. */
+  flex: 0 0 100%;
+  inline-size: 100%;
+}
+
+.falcon-tabs__list {
+  display: flex;
+  gap: 4px;
+  border-block-end: 2px solid #e2e2e2;
+  overflow-x: auto;
+  /* overflow-x: auto also makes the other axis scrollable; the tabs' -2px margin
+     would then show a tiny vertical scrollbar. */
+  overflow-y: hidden;
+}
+
+.falcon-tabs__tab {
+  padding: 12px 20px;
+  border: 0;
+  border-block-end: 3px solid transparent;
+  margin-block-end: -2px;
+  background: none;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.falcon-tabs__tab[aria-selected='true'] { border-block-end-color: #cf4417; font-weight: 600; }
+.falcon-tabs__tab:focus-visible { outline: 2px solid #cf4417; outline-offset: 2px; }
+
+.falcon-tabs__panel { padding-block: 24px; }
+.falcon-tabs__edit-label { font-size: 12px; text-transform: uppercase; color: #777; margin-block-end: 8px; }
+
+/* Images dropped into a tab (e.g. the baggage size diagrams) stay readable instead of filling the full row. */
+.falcon-tabs__panel img { max-inline-size: 480px; block-size: auto; }

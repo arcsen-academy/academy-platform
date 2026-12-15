@@ -49,7 +49,7 @@
 }
 
 .navigation.navigation-horizontal {
-  @apply w-full pr-[70px] mt-[-15px] max-mobile-large:pr-0;
+  @apply w-full pe-[70px] mt-[-15px] max-mobile-large:pe-0; /* logical padding for RTL */
 
   .menu-mobile-navigate {
     @apply hidden;
@@ -67,7 +67,7 @@
 
     .level0,
     .level1 {
-      @apply float-left ml-[30px];
+      @apply float-start ms-[30px]; /* logical float/margin for RTL */
 
       > .navigation-title {
         > a {
