@@ -14,6 +14,10 @@ import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "src/lib/utils";
+// ISR: serve the cached page, regenerate it in the background
+// at most once every 60 seconds after a request.
+export const revalidate = 3600;
+//export const dynamic = 'force-dynamic';
 
 type PageProps = {
   params: Promise<{
