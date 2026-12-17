@@ -1,19 +1,19 @@
+import components from ".sitecore/component-map";
+import sites from ".sitecore/sites.json";
+import { getPageMetadata, SiteInfo } from "@sitecore-content-sdk/nextjs";
 import { isDesignLibraryPreviewData } from "@sitecore-content-sdk/nextjs/editing";
 import { Metadata } from "next";
-import { notFound } from "next/navigation";
-import { draftMode, headers as nextHeaders } from "next/headers";
-import { getPageMetadata } from "@sitecore-content-sdk/nextjs";
-import { SiteInfo } from "@sitecore-content-sdk/nextjs";
-import sites from ".sitecore/sites.json";
-import { routing } from "src/i18n/routing";
-import scConfig from "sitecore.config";
-import client from "src/lib/sitecore-client";
-import Layout from "src/Layout";
-import components from ".sitecore/component-map";
-import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
+import { draftMode, headers as nextHeaders } from "next/headers";
+import { notFound } from "next/navigation";
+import scConfig from "sitecore.config";
+import { routing } from "src/i18n/routing";
+import Layout from "src/Layout";
+import client from "src/lib/sitecore-client";
 import { getBaseUrl } from "src/lib/utils";
+import Providers from "src/Providers";
+export const revalidate = 3600;
 
 type PageProps = {
   params: Promise<{
