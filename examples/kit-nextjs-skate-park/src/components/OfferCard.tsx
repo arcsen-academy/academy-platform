@@ -18,7 +18,16 @@ export const Default = ({ params, fields }: OfferCardProps) => {
       <Text tag="h3" field={fields.Title} />
       <Text tag="p" field={fields.Discount} />
       <span>{t('FromPrice')} {fields.Price?.value} SAR</span>
-      <DateField field={fields['Valid From']} />
+      <DateField
+  field={fields['Valid From']}
+  render={(date) =>
+    date!.toLocaleDateString('en-GB', {
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric',
+    })
+  }
+/>
     </article>
   );
 };
