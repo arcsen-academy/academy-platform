@@ -1,0 +1,34 @@
+﻿---
+ID: "c7185c65-76ed-4c5c-9c86-3c69fadec292"
+Parent: "265a2be8-379f-459c-83dc-7d75d1a4e771"
+Template: "265a2be8-379f-459c-83dc-7d75d1a4e771"
+Path: /sitecore/templates/Project/abdelrahmanhany/Shipment/__Standard Values
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T200542Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "cf922aaa-5d7d-46fd-b59b-1accdbf2727f"
+    - ID: "ae85f109-db4f-4785-9886-17b6b533410f"
+      Hint: Title
+      Value: $name
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T200605Z

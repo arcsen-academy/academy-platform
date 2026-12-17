@@ -1,0 +1,67 @@
+﻿---
+ID: "afa88072-aedd-45c9-8501-a192964a97ef"
+Parent: "5b0b12ed-33b6-4672-bea9-1ccf7d8a40ac"
+Template: "265a2be8-379f-459c-83dc-7d75d1a4e771"
+Path: "/sitecore/content/abdelrahmanhany/cargo-abdelrahmanhany/Data/Shipments/shp-1001"
+SharedFields:
+- ID: "ab81a8e6-d3c2-476f-a06c-2461e4c29b74"
+  Hint: Weight Kg
+  Value: 420
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "11a5cecf-3101-44e5-bbfd-ab2b2430515c"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T201155Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "b11026a4-87d2-4283-860a-df7bb56916dc"
+    - ID: "ae85f109-db4f-4785-9886-17b6b533410f"
+      Hint: Title
+      Value: مستلزمات طبية إلى جدة
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T201210Z
+    - ID: "e03f3cae-bf70-47c4-9e9c-85efbaf28008"
+      Hint: Destination Airport
+      Value: "{2B7E0CDF-0CD0-4EF5-9BA2-B270F32A2043}"
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T200929Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6eb77b7b-2a04-4478-a6ae-f405c78d9533"
+    - ID: "ae85f109-db4f-4785-9886-17b6b533410f"
+      Hint: Title
+      Value: Medical supplies to Jeddah
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T201003Z
+    - ID: "e03f3cae-bf70-47c4-9e9c-85efbaf28008"
+      Hint: Destination Airport
+      Value: "{2B7E0CDF-0CD0-4EF5-9BA2-B270F32A2043}"

@@ -1,0 +1,61 @@
+﻿---
+ID: "6aec54da-9fdf-4d8e-b697-3c1d0dbf03aa"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Amman"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 640
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{72712409-D397-4CFE-811E-780138111F54}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{44925A7F-6074-45D0-BD06-52A0F2E382E2}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "c6e846cb-2d99-493d-a0a8-d6f5094a54bd"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: Jordan's hillside capital and gateway to Petra, with a Roman theatre right in the heart of the city.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261125T134735Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{4856CFAA-0BAA-4AC0-9542-205A91BD91F9}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "053b50ba-54df-4e9b-91bb-34b7abee5c5e"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163640Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Amman</strong> is the capital of Jordan, a lively city of white limestone houses spread across a series of hills. Known in Roman times as <strong>Philadelphia</strong>, it mixes ancient ruins with modern cafés, markets and a busy food scene.</p>
+        
+        <p>Old and new sit side by side here. You can explore a hilltop citadel in the morning, eat street food in the old downtown at lunch, and watch the sunset from a rooftop in the evening.</p>
+        
+        <ul>
+          <li><strong>Amman Citadel:</strong> the Temple of Hercules and an Umayyad palace, with views over the whole city</li>
+          <li><strong>Roman Theatre:</strong> a 2nd-century theatre cut into the hillside that once seated about 6,000 people</li>
+          <li><strong>Downtown:</strong> souks, spice shops and famous falafel and hummus spots</li>
+          <li><strong>Rainbow Street:</strong> cafés, galleries and evening walks in the Jabal Amman area</li>
+        </ul>
+        
+        <p>Amman is also the best base for day trips to <strong>Jerash</strong>, <strong>the Dead Sea</strong> and <strong>Petra</strong>. The best times to visit are <strong>spring (March to May)</strong> and <strong>autumn (September to November)</strong>. Flights land at Queen Alia International Airport (AMM), about 35 km south of the city.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Amman

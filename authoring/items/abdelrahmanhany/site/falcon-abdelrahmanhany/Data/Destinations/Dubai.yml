@@ -1,0 +1,61 @@
+﻿---
+ID: "ab6ed09c-162f-44c5-8c3b-0c66fe81cfcb"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Dubai"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 820
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{BEB9BE31-256C-4B28-8380-E765692FA2AD}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{8B7977C5-1D80-44BB-862D-09194F447C10}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1e863590-80ae-4c36-942a-394ade84828f"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: "Home to the Burj Khalifa, the world's tallest building, golden desert dunes and world-class shopping on the Arabian Gulf."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261125T134620Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{4ABC92B2-D62A-4402-A43E-C5BDC926174F}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "4d5c9cd4-aca6-4b6c-81e4-20c370405a6f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163718Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Dubai</strong> is the most famous city in the United Arab Emirates, known for its record-breaking skyline, luxury shopping and sunny beaches on the Arabian Gulf. In a few decades it grew from a small trading port into one of the world's busiest travel hubs.</p>
+        
+        <p>Dubai blends the futuristic with the traditional. You can ride to the top of the world's tallest building in the morning, cross the creek on a wooden <strong>abra</strong> boat in the afternoon, and spend the evening on a desert safari under the stars.</p>
+        
+        <ul>
+          <li><strong>Burj Khalifa:</strong> the world's tallest building, with observation decks high above the city</li>
+          <li><strong>Old Dubai:</strong> the Al Fahidi historic district, Dubai Creek, and the gold and spice souks</li>
+          <li><strong>Palm Jumeirah:</strong> a palm-shaped artificial island lined with resorts and beaches</li>
+          <li><strong>Desert safari:</strong> dune drives, camel rides and dinner at a desert camp</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>November to March</strong>, when the weather is warm but not too hot. Flights land at Dubai International Airport (DXB), one of the world's busiest airports, close to the city centre.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Dubai

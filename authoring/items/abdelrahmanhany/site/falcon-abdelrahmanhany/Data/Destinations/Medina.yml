@@ -1,0 +1,61 @@
+﻿---
+ID: "55f4f16c-45e7-4212-be36-bc7ec0832b66"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Medina"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 700
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{BEB9BE31-256C-4B28-8380-E765692FA2AD}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{DC828039-E23C-475A-B57D-78ACA34E7A14}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "21b64b85-1e5d-4f6b-b63a-1c38431c281a"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: Islam's second holiest city, home to the Prophet's Mosque and centuries of history.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261125T134810Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{ED1558E7-1E8B-4A04-8ED2-84954D01D806}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "95b07402-cec9-479e-ad45-87eacc408d24"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163809Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Medina</strong> (Al-Madinah Al-Munawwarah) is a city in western Saudi Arabia and the second holiest city in Islam. It was here that the Prophet Muhammad settled after the Hijra, and the city has welcomed visitors and pilgrims from around the world ever since.</p>
+        
+        <p>Medina is known for its calm, spiritual atmosphere, its date-palm farms and the deep history of the early Islamic era. Many pilgrims visit Medina before or after performing Umrah or Hajj in Makkah.</p>
+        
+        <ul>
+          <li><strong>The Prophet's Mosque:</strong> Al-Masjid an-Nabawi, one of the largest mosques in the world, with its famous green dome</li>
+          <li><strong>Quba Mosque:</strong> the first mosque built in Islam</li>
+          <li><strong>Mount Uhud:</strong> the site of the historic Battle of Uhud</li>
+          <li><strong>Date farms and markets:</strong> home to famous varieties such as Ajwa dates</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>November to February</strong>, when temperatures are cooler. Flights land at Prince Mohammad bin Abdulaziz International Airport (MED), and the <strong>Haramain high-speed railway</strong> connects Medina to Makkah and Jeddah.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Medina

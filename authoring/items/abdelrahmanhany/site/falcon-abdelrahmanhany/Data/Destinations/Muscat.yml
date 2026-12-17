@@ -1,0 +1,61 @@
+﻿---
+ID: "e514b409-b7b3-41c6-8c1f-c1860af9b169"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Muscat"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 900
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{BEB9BE31-256C-4B28-8380-E765692FA2AD}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{DC0243D8-DF51-4E41-ACE5-F3A864B832FF}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "ae4e7904-cef5-4aa6-8c1f-19e6aec9afdc"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: Oman's calm coastal capital, framed by rugged mountains, and a historic market.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261125T134957Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{9BAD3DAA-9E2F-474D-9D2B-15AB557AAC5C}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "19c4f102-90ac-48f7-9cea-bc0d62a12507"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163825Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Muscat</strong> is the capital of Oman, set between the rugged <strong>Hajar Mountains</strong> and the blue waters of the Gulf of Oman. Known for its low white buildings, clean streets and relaxed pace, it is one of the most charming capitals in the Gulf.</p>
+        
+        <p>Muscat mixes Arabian tradition with natural beauty. You can explore old forts and busy souks, take a boat out to spot dolphins, and drive a short way inland to swim in emerald-green wadis.</p>
+        
+        <ul>
+          <li><strong>Sultan Qaboos Grand Mosque:</strong> famous for its huge hand-woven carpet and grand crystal chandelier</li>
+          <li><strong>Mutrah Souq and Corniche:</strong> a traditional market of frankincense, silver and spices beside the harbour</li>
+          <li><strong>Royal Opera House Muscat:</strong> an elegant venue for music, theatre and the arts</li>
+          <li><strong>Old Muscat:</strong> Al Alam Palace between the Portuguese-era forts of Al Jalali and Al Mirani</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>October to April</strong>, when the weather is warm and sunny. Flights land at Muscat International Airport (MCT), west of the old city.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Muscat

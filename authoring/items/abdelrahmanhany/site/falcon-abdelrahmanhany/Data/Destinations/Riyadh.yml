@@ -1,0 +1,61 @@
+﻿---
+ID: "9f2c344e-908d-4914-8c15-1d51721e07cc"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Riyadh"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 750
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{BEB9BE31-256C-4B28-8380-E765692FA2AD}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{B039A99A-F511-41F6-BABF-5CAF6DD4BBD0}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "26af584f-b830-4082-9a6d-77013715a685"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: "Saudi Arabia's capital pairs gleaming skyscrapers like Kingdom Centre with the mud-brick heritage of historic Diriyah."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261125T134547Z
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{5073AD97-6ED7-4205-9992-A81A82E8C99A}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6f8d1c36-c7d9-4b30-8cdf-6352cdad7580"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T163844Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p><strong>Riyadh</strong> is the capital and largest city of Saudi Arabia, in the heart of the <strong>Najd</strong> region in the centre of the Arabian Peninsula. A modern city of tall towers and wide highways, it is also the birthplace of the Saudi state.</p>
+        
+        <p>Riyadh balances deep heritage with fast-growing entertainment. You can explore mud-brick forts and historic districts during the day, then enjoy the city's food, events and lively seasonal festivals at night.</p>
+        
+        <ul>
+          <li><strong>Diriyah:</strong> the UNESCO-listed At-Turaif district, the original home of the Saudi royal family</li>
+          <li><strong>Masmak Fortress:</strong> a clay-and-mud-brick fort at the centre of the city's history</li>
+          <li><strong>Kingdom Centre:</strong> a landmark tower with a sky bridge offering views across the city</li>
+          <li><strong>Edge of the World:</strong> dramatic cliffs rising from the desert, a popular day trip from the city</li>
+        </ul>
+        
+        <p>The best time to visit is <strong>November to March</strong>, when the desert weather is cooler and pleasant. Flights land at King Khalid International Airport (RUH), north of the city.</p>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Riyadh

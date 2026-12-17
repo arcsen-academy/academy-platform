@@ -1,0 +1,73 @@
+﻿---
+ID: "90b71fff-1aa0-4382-96b0-46e0341fbfd1"
+Parent: "2ae21b4d-fffa-4427-94b2-01ede2b292c0"
+Template: "b1f525e0-348d-4b5c-91ce-57127e4628bf"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Offers/Jeddah Weekend"
+SharedFields:
+- ID: "a65aac07-1a67-4383-a669-acab3456c181"
+  Hint: Destination
+  Value: "{B335AC91-B2C2-4F18-8FE8-EAEECE7FEB0F}"
+- ID: "b0bdaee1-89b3-4229-8407-f7d84639d1c0"
+  Hint: Valid Until
+  Value: 20270228T000000Z
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1125bf86-f9f1-4633-bd5f-d9891cf329e9"
+- ID: "ddbd3bbd-3719-41fc-962e-90d07e852131"
+  Hint: Valid From
+  Value: 20261201T000000Z
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "099c0995-700b-4f18-a01c-53fd73003ada"
+      Hint: Terms
+      Value: العرض صالح للرحلات المغادرة من الخميس إلى السبت فقط. يسري على تذاكر الذهاب والعودة في الدرجة السياحية المحجوزة قبل موعد السفر بسبعة أيام على الأقل. لا يمكن الجمع بينه وبين العروض الأخرى. يُسمح بالتعديل مقابل رسوم، والتذاكر غير قابلة للاسترداد.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261205T100933Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0f8a7eac-8b2c-407f-a013-0acdeedf4fb7"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261205T100946Z
+    - ID: "f3d249b8-51c9-4ad8-a53b-0befbd95a4bd"
+      Hint: Title
+      Value: عطلة نهاية الأسبوع في جدة
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "099c0995-700b-4f18-a01c-53fd73003ada"
+      Hint: Terms
+      Value: "Valid on departures from Thursday to Saturday only. Applies to round-trip economy fares booked at least 7 days before travel. Not combinable with other promotions. Changes are allowed for a fee; tickets are non-refundable."
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261202T075423Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "6709d72d-a502-4091-a201-7f916685593c"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261202T075852Z
+    - ID: "f3d249b8-51c9-4ad8-a53b-0befbd95a4bd"
+      Hint: Title
+      Value: Jeddah Weekend

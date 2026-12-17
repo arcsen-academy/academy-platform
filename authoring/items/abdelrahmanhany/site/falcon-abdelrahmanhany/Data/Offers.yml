@@ -1,0 +1,23 @@
+﻿---
+ID: "2ae21b4d-fffa-4427-94b2-01ede2b292c0"
+Parent: "2e31fe34-28ee-4b65-bfd5-558dfd896b09"
+Template: "387baca4-20b2-4ed0-aa47-d918c68cf784"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Offers"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261130T153020Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8bc7de69-947c-4519-bd6b-cca8bb6930bd"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T153026Z

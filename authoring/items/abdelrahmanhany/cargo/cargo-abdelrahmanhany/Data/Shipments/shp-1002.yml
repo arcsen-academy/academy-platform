@@ -1,0 +1,67 @@
+﻿---
+ID: "fda8c741-4c87-4cac-9ac5-844701e458da"
+Parent: "5b0b12ed-33b6-4672-bea9-1ccf7d8a40ac"
+Template: "265a2be8-379f-459c-83dc-7d75d1a4e771"
+Path: "/sitecore/content/abdelrahmanhany/cargo-abdelrahmanhany/Data/Shipments/shp-1002"
+SharedFields:
+- ID: "ab81a8e6-d3c2-476f-a06c-2461e4c29b74"
+  Hint: Weight Kg
+  Value: 420
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "1795640d-24fe-4d66-994d-7dd66fd5007c"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T201224Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8af88c16-2bd1-4c73-bcb0-a72890c6688f"
+    - ID: "ae85f109-db4f-4785-9886-17b6b533410f"
+      Hint: Title
+      Value: شتلات نخيل إلى العلا
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T201236Z
+    - ID: "e03f3cae-bf70-47c4-9e9c-85efbaf28008"
+      Hint: Destination Airport
+      Value: "{052F2AB4-4EEB-42FE-9999-36BC59439AAD}"
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261210T201050Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e493a5cc-04d0-4c71-9d50-0a9bb1719804"
+    - ID: "ae85f109-db4f-4785-9886-17b6b533410f"
+      Hint: Title
+      Value: Date palm seedlings to AlUla
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261210T201132Z
+    - ID: "e03f3cae-bf70-47c4-9e9c-85efbaf28008"
+      Hint: Destination Airport
+      Value: "{052F2AB4-4EEB-42FE-9999-36BC59439AAD}"

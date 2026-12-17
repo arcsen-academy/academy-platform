@@ -1,0 +1,79 @@
+﻿---
+ID: "a618ec7c-3cc3-4e51-a62f-2d0ab965cb23"
+Parent: "2ae21b4d-fffa-4427-94b2-01ede2b292c0"
+Template: "b1f525e0-348d-4b5c-91ce-57127e4628bf"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Offers/Winter in AlUla"
+SharedFields:
+- ID: "88d6feed-42a2-4f88-b942-b0284c49b2ce"
+  Hint: Discount Percent
+  Value: 15
+- ID: "a65aac07-1a67-4383-a669-acab3456c181"
+  Hint: Destination
+  Value: "{837BAB9D-4251-4824-A157-CBA9BA5EC776}"
+- ID: "b0bdaee1-89b3-4229-8407-f7d84639d1c0"
+  Hint: Valid Until
+  Value: 20270331T000000Z
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "0a77f663-5c0b-441c-93b1-349c500b88d8"
+- ID: "ddbd3bbd-3719-41fc-962e-90d07e852131"
+  Hint: Valid From
+  Value: 20261201T000000Z
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "099c0995-700b-4f18-a01c-53fd73003ada"
+      Hint: Terms
+      Value: العرض للحجوزات الجديدة فقط، والمقاعد محدودة.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261202T075611Z
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "e82d0240-1292-44df-b6bc-c361142c836b"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261202T075643Z
+    - ID: "f3d249b8-51c9-4ad8-a53b-0befbd95a4bd"
+      Hint: Title
+      Value: شتاء في العلا
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "099c0995-700b-4f18-a01c-53fd73003ada"
+      Hint: Terms
+      Value: Valid for new bookings only, on Falcon Air flights to AlUla (ULH). The discount applies to the base fare and excludes taxes and fees. Travel must be completed by 31 March 2027. Seats are limited and the offer may end early once they are sold out.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261202T075324Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8587ace9-8ab9-4f63-93ed-58786f1fa8b2"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261209T204249Z
+    - ID: "f3d249b8-51c9-4ad8-a53b-0befbd95a4bd"
+      Hint: Title
+      Value: Winter in AlUla

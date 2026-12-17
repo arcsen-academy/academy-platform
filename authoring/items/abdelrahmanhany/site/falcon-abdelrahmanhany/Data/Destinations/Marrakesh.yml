@@ -1,0 +1,111 @@
+﻿---
+ID: "12b9594b-ee91-4d0f-b333-4c3695039304"
+Parent: "fc2af740-30a2-4ba2-bbf7-8b778eab0cdb"
+Template: "c36ca086-91dd-4bda-8cc5-02e41b5ed0dd"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Destinations/Marrakesh"
+SharedFields:
+- ID: "25dc6480-0407-45c9-af43-75a7abd3b2c4"
+  Hint: From Price
+  Value: 900
+- ID: "2965188c-f1c4-4b45-b6be-d98b8c7c14f7"
+  Hint: Region
+  Value: "{940591A0-1321-46D1-AA21-D58352C6AF6A}"
+- ID: "3d0c1fdc-8d1c-4852-8f11-7f05a4c2df1a"
+  Hint: Airport
+  Value: "{F02B4E7F-705D-48B0-8C65-22F635969883}"
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "7799c991-a782-4d1c-9783-a7e27fff0c62"
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: اكتشف المدينة الحمراء في المغرب، حيث القصور التاريخية والأسواق الحيوية وسحر جبال الأطلس.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261209T221102Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{4E4E1AB7-0B87-4377-B40E-A7146094C395}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "332b320e-433a-4209-9e1e-3dbc0c12d347"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261209T223203Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p>سافر إلى <strong>مراكش</strong> واستمتع بمزيج ساحر بين الأصالة والتاريخ والفخامة العصرية على سفوح جبال الأطلس. تجول في أزقة المدينة القديمة المدرجة على قائمة اليونسكو، وعش الأجواء الحيوية في ساحة جامع الفنا، واسترخِ في الرياض المغربية التقليدية والحدائق الهادئة.</p>
+        <ul>
+          <li><strong>معالم لا تفوتك:</strong> زر جامع الكتبية، وقصر الباهية، وحديقة ماجوريل الساحرة.</li>
+          <li><strong>أسواق مليئة بالحياة:</strong> تسوق أجود المنسوجات اليدوية، والتوابل المغربية، والمصنوعات الجلدية الأصيلة.</li>
+          <li><strong>بوابة المغامرات:</strong> انطلق في رحلات استكشافية إلى جبال الأطلس أو استمتع بتجربة التخييم في صحراء أكفاي.</li>
+        </ul>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: مراكش 
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "001dd393-96c5-490b-924a-b0f25cd9efd8"
+      Hint: __Lock
+      Value: <r />
+    - ID: "1d8a089b-c038-4aec-acdd-a965da7c2b23"
+      Hint: Summary
+      Value: Explore the Red City of Morocco, where historic palaces, vibrant Markets, and the Atlas Mountains meet.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261209T220649Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{FB04317F-01A6-4125-B9AD-228061673C06}"
+    - ID: "7a40f81f-131d-4cf3-af48-31fd4497e286"
+      Hint: Hero Image
+      Value: |
+        <image mediaid="{4E4E1AB7-0B87-4377-B40E-A7146094C395}" />
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "0c0b71e2-8027-47de-9170-7488bfaab527"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261209T225654Z
+    - ID: "ecefed10-3de3-4433-b6dd-903f1eadcb37"
+      Hint: Description
+      Value: |
+        <p>Discover <strong>Marrakesh</strong>, a captivating blend of ancient tradition and modern luxury at the foothills of the Atlas Mountains. Wander through the UNESCO-listed Medina, experience the lively atmosphere of Jemaa el-Fnaa square, and unwind in serene gardens and boutique riads.</p>
+        <ul>
+          <li><strong>Iconic Landmarks:</strong> Visit the Koutoubia Mosque, Bahia Palace, and the Majorelle Garden.</li>
+          <li><strong>Vibrant Souks:</strong> Shop for handcrafted textiles, spices, and traditional Moroccan leather goods.</li>
+          <li><strong>Gateway to Adventure:</strong> Book excursions into the Atlas Mountains or overnight stays in the Agafay Desert.</li>
+        </ul>
+    - ID: "fe0d61cb-84c3-4992-b648-7dcd7e87ed2e"
+      Hint: Name
+      Value: Marrakesh

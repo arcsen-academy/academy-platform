@@ -1,3 +1,4 @@
+import HtmlLangDir from 'src/components/content-sdk/HtmlLangDir';
 import { isDesignLibraryPreviewData } from "@sitecore-content-sdk/nextjs/editing";
 import { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -14,6 +15,10 @@ import Providers from "src/Providers";
 import { NextIntlClientProvider } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { getBaseUrl } from "src/lib/utils";
+
+// ISR: serve the cached page, regenerate it in the background
+// at most once every 3600 seconds after a request.
+export const revalidate = 3600;
 
 type PageProps = {
   params: Promise<{
@@ -60,6 +65,7 @@ export default async function Page({ params }: PageProps) {
 
   return (
     <NextIntlClientProvider>
+      <HtmlLangDir locale={locale} />
       <Providers page={page} componentProps={componentProps}>
         <Layout page={page} baseUrl={baseUrl || undefined} />
       </Providers>

@@ -1,0 +1,83 @@
+﻿---
+ID: "888c9b25-346f-412a-b248-2ec9ceff462f"
+Parent: "2ae21b4d-fffa-4427-94b2-01ede2b292c0"
+Template: "b1f525e0-348d-4b5c-91ce-57127e4628bf"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Offers/Cairo Culture Week"
+SharedFields:
+- ID: "88d6feed-42a2-4f88-b942-b0284c49b2ce"
+  Hint: Discount Percent
+  Value: 20
+- ID: "a4f985d9-98b3-4b52-aaaf-4344f6e747c6"
+  Hint: __Workflow
+  Value: "{5F96DC6C-667B-45B0-826A-9B3FA09AE379}"
+- ID: "a65aac07-1a67-4383-a669-acab3456c181"
+  Hint: Destination
+  Value: "{7EA523FD-11E6-4283-8907-7D8BC762D580}"
+- ID: "b0bdaee1-89b3-4229-8407-f7d84639d1c0"
+  Hint: Valid Until
+  Value: 20270430T000000Z
+- ID: "dbbbeca1-21c7-4906-9dd2-493c1efa59a2"
+  Hint: __Shared revision
+  Value: "b5397200-bfe5-4fab-8439-4d0d17fd6e1a"
+- ID: "ddbd3bbd-3719-41fc-962e-90d07e852131"
+  Hint: Valid From
+  Value: 20270115T000000Z
+Languages:
+- Language: "ar-EG"
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "099c0995-700b-4f18-a01c-53fd73003ada"
+      Hint: Terms
+      Value: |
+        <p dir="rtl">صالح للحجوزات التي تتم بين 15 يناير و30 أبريل 2027. الحد الأدنى للإقامة 3 ليالٍ. يُطبَّق الخصم على السعر الأساسي لتذاكر الدرجة السياحية ودرجة رجال الأعمال. قد تُطبَّق فترات حظر خلال العطلات الرسمية. تحتفظ طيران فالكون بحق تعديل هذا العرض أو سحبه.</p>
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261211T004709Z
+    - ID: "3e431de1-525e-47a3-b6b0-1ccbec3a8c98"
+      Hint: __Workflow state
+      Value: "{96503E6C-E2DE-4659-90F7-AD2B6C4B081F}"
+    - ID: "52807595-0f8f-4b20-8d2a-cb71d28c6103"
+      Hint: __Owner
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "5dd74568-4d4b-44c1-b513-0af5f4cda34f"
+      Hint: __Created by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "a3ccafb2-f234-46c9-8bf8-adeb29a134d0"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261211T004808Z
+    - ID: "f3d249b8-51c9-4ad8-a53b-0befbd95a4bd"
+      Hint: Title
+      Value: أسبوع الثقافة في القاهرة
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "099c0995-700b-4f18-a01c-53fd73003ada"
+      Hint: Terms
+      Value: Valid for bookings made between 15 January and 30 April 2027. Minimum stay of 3 nights. The discount applies to the base fare of economy and business class tickets. Blackout dates may apply during public holidays. Falcon Air reserves the right to change or withdraw this offer.
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261202T075457Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "2d2176b3-3723-4c80-86a0-5e1af9c6548f"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261202T075916Z
+    - ID: "f3d249b8-51c9-4ad8-a53b-0befbd95a4bd"
+      Hint: Title
+      Value: Cairo Culture Week

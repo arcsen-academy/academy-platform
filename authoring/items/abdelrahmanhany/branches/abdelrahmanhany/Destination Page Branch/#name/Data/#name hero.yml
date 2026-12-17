@@ -1,0 +1,23 @@
+﻿---
+ID: "d64096e5-e84b-4018-9bb7-eb763f22d0ca"
+Parent: "e0c9163c-ceeb-4981-9eca-22711dfdebda"
+Template: "f6d92e1a-2199-4de8-b32f-49efd8e69b9d"
+Path: /sitecore/templates/Branches/Project/abdelrahmanhany/Destination Page Branch/$name/Data/$name hero
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261202T083220Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "9f3bc0cf-469d-4f4d-b496-412d3fbf6ea9"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261202T083458Z

@@ -1,0 +1,26 @@
+﻿---
+ID: "940591a0-1321-46d1-aa21-d58352c6af6a"
+Parent: "04757e02-375c-418c-a1f3-06c7f8c8d2c2"
+Template: "76d60d48-e91c-48e6-a164-70e5084873d6"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Regions/North Africa"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "0b5f3f68-c514-4715-b11d-7c2f0e01491a"
+      Hint: Name
+      Value: North Africa
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261130T161531Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "8719ff43-741a-4db5-8f87-020240fbdd41"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T161531Z

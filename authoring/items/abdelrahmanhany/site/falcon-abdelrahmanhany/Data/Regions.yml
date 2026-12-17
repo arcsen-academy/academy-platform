@@ -1,0 +1,23 @@
+﻿---
+ID: "04757e02-375c-418c-a1f3-06c7f8c8d2c2"
+Parent: "2e31fe34-28ee-4b65-bfd5-558dfd896b09"
+Template: "1b785716-9ae8-418f-a6a0-5b1dddbdaf2f"
+Path: "/sitecore/content/abdelrahmanhany/falcon-abdelrahmanhany/Data/Regions"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: 20261130T152850Z
+    - ID: "8cdc337e-a112-42fb-bbb4-4143751e123f"
+      Hint: __Revision
+      Value: "840d3e21-41b3-4e0e-96ab-ea5edd7640ec"
+    - ID: "badd9cf9-53e0-4d0c-bcc0-2d784c282f6a"
+      Hint: __Updated by
+      Value: |
+        sitecore\abd.hanyomar3599@gmail.com
+    - ID: "d9cf14b1-fa16-4ba6-9288-e8a174d4d522"
+      Hint: __Updated
+      Value: 20261130T152850Z

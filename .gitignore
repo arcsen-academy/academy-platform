@@ -49,3 +49,8 @@ packages/
 
 # VS Code settings
 .vscode/
+
+# Local environment files (may contain secrets)
+.env
+.env.local
+.env.*.local
