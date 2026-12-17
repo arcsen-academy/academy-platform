@@ -1,5 +1,7 @@
 import "./globals.css";
 import { Roboto } from "next/font/google";
+import { getLocale } from "next-intl/server";
+import { routing } from "src/i18n/routing";
 
 // Configure the font
 const roboto = Roboto({
@@ -9,13 +11,27 @@ const roboto = Roboto({
   variable: "--font-roboto", // optional CSS variable for easier usage
 });
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  let locale: string = routing.defaultLocale;
+
+  try {
+    locale = await getLocale();
+  } catch {
+    locale = routing.defaultLocale;
+  }
+
+  const isRtl = locale.toLowerCase().startsWith("ar");
+
   return (
-    <html lang="en" className={roboto.variable}>
+    <html
+      lang={locale}
+      dir={isRtl ? "rtl" : "ltr"}
+      className={roboto.variable}
+    >
       <head>
         <link
           rel="preconnect"

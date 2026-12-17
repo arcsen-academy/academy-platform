@@ -1,0 +1,21 @@
+.falcon-tabs { margin-block: 40px; }
+.falcon-tabs__list {
+  display: flex;
+  gap: 4px;
+  border-block-end: 2px solid #e2e2e2;
+  overflow-x: auto;
+}
+.falcon-tabs__tab {
+  padding: 12px 20px;
+  border: 0;
+  border-block-end: 3px solid transparent;
+  margin-block-end: -2px;
+  background: none;
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.falcon-tabs__tab[aria-selected='true'] { border-block-end-color: #cf4417; font-weight: 600; }
+.falcon-tabs__tab:focus-visible { outline: 2px solid #cf4417; outline-offset: 2px; }
+.falcon-tabs__panel { padding-block: 24px; }
+.falcon-tabs__edit-label { font-size: 12px; text-transform: uppercase; color: #777; margin-block-end: 8px; }

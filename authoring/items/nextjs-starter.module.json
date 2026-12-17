@@ -1,14 +1,14 @@
 {
-    "$schema": "../../.sitecore/schemas/ModuleFile.schema.json",
-    "namespace": "nextjs-starter",
-    "items": {
-        "path": "nextjs-starter",
-        "includes": [
-            {
-                "name": "DefaultRenderingHost",
-                "path": "/sitecore/system/Settings/Services/Rendering Hosts/Default",
-                "scope": "singleItem"
-            }
-        ]
-    }
+  "namespace": "Students.Mohamedhosny",
+  "items": {
+    "includes": [
+      { "name": "templates", "path": "/sitecore/templates/Project/mohamedhosny" },
+      { "name": "branches", "path": "/sitecore/templates/Branches/Project/mohamedhosny" },
+      { "name": "renderings", "path": "/sitecore/layout/Renderings/Project/mohamedhosny" },
+      { "name": "presentation", "path": "/sitecore/content/mohamedhosny/falcon-mohamedhosny/Presentation" },
+      { "name": "data", "path": "/sitecore/content/mohamedhosny/falcon-mohamedhosny/Data" },
+      { "name": "cargo", "path": "/sitecore/content/mohamedhosny/cargo-mohamedhosny" },
+      { "name": "workflow", "path": "/sitecore/system/Workflows/Falcon workflow mohamedhosny" }
+    ]
+  }
 }
